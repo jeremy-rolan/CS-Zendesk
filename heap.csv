@@ -1,0 +1,1337 @@
+source,destination,notes
+https://help.heap.io/hc/en-us/sections/15388233910300--Classic-Popular,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388234647580--Classic-Session-Replay-Overview,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388211756956--Classic-Session-Replay-Data-Privacy,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388240924572--Classic-Session-Replay-Known-Issues,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388193764252--Classic-Session-Replay-Caching-Crawling-FAQs,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388236533020--Classic-Session-Replay-Site-Compatibility-FAQs,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388238989468--Classic-Session-Replay-Data-Capture-FAQs,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/sections/15388235235228--Classic-Session-Replay-General-FAQs,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699939411740--Classic-What-happens-if-I-go-over-my-session-replay-limit,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699953616668--Classic-Rage-clicks-in-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699934810268--Classic-How-can-I-share-session-replays,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699955758748--Classic-What-do-the-face-icons-mean,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699972826908--Classic-Session-Replay-Privacy-and-Security-Settings,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699988780956--Classic-How-long-does-it-take-for-replays-to-appear,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699959380252--Classic-How-do-I-prevent-session-replay-from-capturing-certain-data-such-as-passwords-and-credit-card-numbers,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699966626076--Classic-How-do-I-block-bot-behavior-from-being-captured-in-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699966682652--Classic-Does-session-replay-load-at-the-same-time-as-Heap,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699966813724--Classic-Session-Replay-InfoSec-Checklist,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699959693596--Classic-What-privacy-settings-does-Session-replay-inherit-from-Heap,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967013788--Classic-I-accidentally-captured-PII-in-a-session-replay-What-do-I-do,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967115292--Classic-Why-do-I-get-a-Something-went-wrong-error-when-trying-to-load-my-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699959963164--Classic-Why-am-I-missing-certain-replays-that-I-know-I-should-have,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967267996--Classic-Why-is-my-session-replay-not-loading-right-ex-text-borders-or-other-page-content-missing,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699960144028--Classic-How-often-is-my-site-cached-crawled-in-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967444764--Classic-Why-can-t-I-see-what-users-are-typing-into-forms,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967520284--Classic-Can-I-trigger-a-manual-re-crawl-of-my-site,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699960349084--Classic-If-my-site-is-updated-will-replays-from-before-the-site-update-show-the-old-or-new-site-look,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967634204--Classic-How-does-session-replay-work-on-a-single-page-application-SPA-site,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699994006172--Classic-How-does-session-replay-work-with-dynamically-generated-CSS,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967810460--Classic-How-do-I-exclude-dynamically-generated-CSS-selectors,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699994153500--Classic-Can-I-choose-where-to-capture-sessions-from-selectively,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699967913116--Classic-Can-I-opt-out-of-all-input-fields,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699968017564--Classic-Can-session-replay-capture-client-side-track-events,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699994395932--Classic-Are-you-recording-my-user-s-screens,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699968104220--Classic-Do-session-replay-tools-track-third-party-data,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700028668572--Classic-Will-session-replay-slow-down-my-site,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699983009692--Classic-Do-I-need-end-user-consent-for-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699983066780--Classic-Can-I-change-the-sample-rate-on-certain-pages,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700028832156--Classic-How-is-the-sample-rate-defined-and-applied,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700020699164--Classic-How-do-I-delete-or-download-a-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700028903452--Classic-How-does-session-replay-work-if-there-is-an-iFrame-on-the-page,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699996753308--Classic-How-do-I-get-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700013123612--Classic-Where-can-I-watch-session-replays-in-Heap,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699996899484--Classic-Does-session-replay-support-the-wildcard-character,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700020970012--Classic-What-does-session-replay-capture,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699997000732--Classic-How-long-are-session-replays-stored,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700021088412--Classic-What-browsers-does-session-replay-support,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700021135132--Classic-How-soon-after-it-s-been-captured-can-I-watch-a-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699997163292--Classic-How-is-a-session-defined-in-session-replay,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18699997237276--Classic-What-is-Auryc-and-why-did-Heap-acquire-it,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+https://help.heap.io/hc/en-us/articles/18700008044060--Classic-What-cookies-does-session-replay-set,/categories/36055091489809,Removal of [Classic] Session Replay Category and its contents (UXANALYSER instance)
+,,ARTICLES - redirect from uxanalyser to contentsquare (Heap brand)
+/articles/18700074084252,/articles/37271679735057,
+/articles/18700089798172,/articles/37271656096657,
+/articles/18700033514652,/articles/37271656852753,
+/articles/18700054131868,/articles/37271864526481,
+/articles/18700033555612,/articles/37271726314001,
+/articles/18700027328540,/articles/37271726725777,
+/articles/18700053820956,/articles/37271681747345,
+/articles/18700110272284,/articles/37271665284113,
+/articles/18700053877660,/articles/37271658523921,
+/articles/18700027475740,/articles/37271696644625,
+/articles/18700053962652,/articles/37271730564369,
+/articles/18700054076060,/articles/37271697524753,
+/articles/18700074285596,/articles/37271719592977,
+/articles/18980611164444,/articles/37271900182033,
+/articles/18700052365980,/articles/37271885073169,
+/articles/18700645853596,/articles/37271890207889,
+/articles/18699952364700,/articles/37271912942609,
+/articles/18699938720668,/articles/37271876844561,
+/articles/18699945937564,/articles/37271902849937,
+/articles/18699934068764,/articles/37271928786577,
+/articles/18699939487644,/articles/37271929028241,
+/articles/18700037261084,/articles/37271713373713,
+/articles/18699946800028,/articles/37271903715857,
+/articles/18700032607516,/articles/37271764662673,
+/articles/18699953597852,/articles/37271929261713,
+/articles/18700000445724,/articles/37271764722193,
+/articles/18699934810268,/categories/36055091489809,Straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699987519516,/articles/37271945292433,
+/articles/18700044800284,/articles/37271705393809,
+/articles/18699963110556,/articles/37271945554321,
+/articles/18699956234908,/articles/37271929896977,
+/articles/18699963598620,/articles/37271915387537,
+/articles/18699963823260,/articles/37271905157393,
+/articles/18699988780956,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700010451228,/articles/37271905439121,
+/articles/18699964163740,/articles/37271905578129,
+/articles/18699964245532,/articles/37271931048721,
+/articles/18699957214108,/articles/37271905856913,
+/articles/18699966381724,/articles/37271916611089,
+/articles/18699959238812,/articles/37271893590673,
+/articles/18699966626076,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699967013788,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18706167905052,/articles/37271906861457,
+/articles/18699959963164,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699960103964,/articles/37271961738897,
+/articles/18699967444764,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699967520284,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699967670044,/articles/37271962216081,
+/articles/18699967735964,/articles/37271907787409,
+/articles/18699967810460,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700131529756,/articles/37271791675793,
+/articles/18699967913116,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699967966748,/articles/37271962493073,
+/articles/18699968104220,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700131678876,/articles/37271844258961,
+/articles/18699968133276,/articles/37271923597201,
+/articles/18700028765212,/articles/37271933528337,
+/articles/18700085704476,/articles/37271792509329,
+/articles/18699983144092,/articles/37271923929233,
+/articles/18699996753308,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700062278300,/articles/37271819218065,
+/articles/18700013190300,/articles/37271908824081,
+/articles/18699997000732,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699997027484,/articles/37271933962897,
+/articles/18699983565468,/articles/37271963446033,
+/articles/18699933387932,/articles/37271963526673,
+/articles/19675482758556,/articles/37271924480529,
+/articles/18699997237276,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700000511516,/articles/37271952750737,
+/articles/18700115854748,/articles/37271831324945,
+/articles/18700045173788,/articles/37271978534801,
+/articles/18700045311516,/articles/37271965781137,
+/articles/18700061324444,/articles/37271953247505,
+/articles/18700055380252,/articles/37271940046993,
+/articles/18700055480476,/articles/37271927479441,
+/articles/18700051744156,/articles/37271994732945,
+/articles/18700064915484,/articles/37271979534353,
+/articles/18700055616924,/articles/37271814629649,
+/articles/18700078227996,/articles/37271940560017,
+/articles/18700052011420,/articles/37271966795025,
+/articles/18700122717724,/articles/37271861236881,
+/articles/18700074668956,/articles/37271971145745,
+/articles/18700052106908,/articles/37271940735505,
+/articles/18700078445468,/articles/37271967001233,
+/articles/18700074779036,/articles/37271941007633,
+/articles/18700074808092,/articles/37271995209361,
+/articles/18700078784028,/articles/37271980096529,
+/articles/18700078879900,/articles/37271971626641,
+/articles/18980610628124,/articles/37271954892305,
+/articles/18700090985244,/articles/37271980457873,
+/articles/18700103392924,/articles/37271995912849,
+/articles/18700079257628,/articles/37271955243281,
+/articles/18700059104028,/articles/37271980794641,
+/articles/18700093472924,/articles/37271942109969,
+/articles/18700093529372,/articles/37271972445841,
+/articles/18700094767388,/articles/37271968138641,
+/articles/18700093643164,/articles/37271955578257,
+/articles/18980618309404,/articles/37271996744337,
+/articles/18980618503324,/articles/37271968526993,
+/articles/18980601651996,/articles/37271997013649,
+/articles/18980580586780,/articles/37271973357329,
+/articles/18700096032412,/articles/37271973499921,
+/articles/18700128532508,/articles/37271973601553,
+/articles/18700096168092,/articles/37271943371921,
+/articles/18700107457692,/articles/37271969234961,
+/articles/18700130991516,/articles/37271982769425,
+/articles/18700115483292,/articles/37271986622225,
+/articles/18700085961884,/articles/37271974893713,
+/articles/18700111030684,/articles/37271998911249,
+/articles/18700116029340,/articles/37271957764625,
+/articles/18700123624860,/articles/37271987265937,
+/articles/18700123779100,/articles/37271999296017,
+/articles/18700147130524,/articles/37271958352785,
+/articles/18700118555548,/articles/37271987783825,
+/articles/18700118662684,/articles/37271958617617,
+/articles/18700147600796,/articles/37271958847377,
+/articles/18700102340252,/articles/37271988264209,
+/articles/18700126291740,/articles/37272000353297,
+/articles/18700147829916,/articles/37272013464465,
+/articles/18700139529372,/articles/37271976666001,
+/articles/18700102687132,/articles/37271985584273,
+/articles/18699918249116,/articles/37271850607761,
+/articles/18700139745436,/articles/37272000961809,
+/articles/18700102777500,/articles/37272001023249,
+/articles/18700119367196,/articles/37271977010321,
+/articles/18700139923612,/articles/37272001204497,
+/articles/18699956194460,/articles/37271837236113,
+/articles/18700054456476,/articles/37271851354385,
+/articles/18699953616668,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699955758748,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699942901148,/articles/37271868821777,
+/articles/18699972739612,/articles/37271837981201,
+/articles/18700061780892,/articles/37271853756945,
+/articles/18699943074460,/articles/37271869018129,
+/articles/18699972826908,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699988720156,/articles/37271853972113,
+/articles/18700054716444,/articles/37271854124817,
+/articles/18699943526940,/articles/37271866870545,
+/articles/18700061920668,/articles/37271866902417,
+/articles/18699959314844,/articles/37271878455825,
+/articles/18700061987612,/articles/37271854479249,
+/articles/18700062017052,/articles/37271854522001,
+/articles/18699966596892,/articles/37271854858385,
+/articles/18699959765020,/articles/37271867763217,
+/articles/18699967267996,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699997671452,/articles/37271879974161,
+/articles/18699997693340,/articles/37271840359441,
+/articles/18700029903388,/articles/37271855957777,
+/articles/18700028832156,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700007529372,/articles/37271885924369,
+/articles/18700029492764,/articles/37271872515217,
+/articles/18700036596636,/articles/37271872778897,
+/articles/18700024728860,/articles/37271872899985,
+/articles/18700032972060,/articles/37271887185041,
+/articles/18700054980508,/articles/37271857838609,
+/articles/18700045365148,/articles/37271857943313,
+/articles/18700001064476,/articles/37271897811473,
+/articles/18700054247836,/articles/37271882531473,
+/articles/18700062436380,/articles/37271842886545,
+/articles/18700062554524,/articles/37271842912913,
+/articles/18700115352732,/articles/37271888219665,
+/articles/18700122899868,/articles/37271898707473,
+/articles/18700078419100,/articles/37271874442769,
+/articles/18700094847132,/articles/37271875549841,
+/articles/18980550978332,/articles/37271899999633,
+/articles/18980595531036,/articles/37271889520401,
+/articles/18700065389980,/articles/37271927690385,
+/articles/20576807083932,/articles/37271876323345,
+/articles/19072200015132,/articles/37271885419921,
+/articles/18700132266780,/articles/37271927827345,
+/articles/18700424096668,/articles/37271912857361,
+/articles/18699938253084,/articles/37271885534353,
+/articles/18699952311964,/articles/37271885557265,
+/articles/18699917834780,/articles/37271927987729,
+/articles/18700054169372,/articles/37271890418961,
+/articles/18699933264284,/articles/37271890477073,
+/articles/18699926063388,/articles/37271876707345,
+/articles/18699938587420,/articles/37271928112529,
+/articles/18700079038492,/articles/37271901224721,
+/articles/18699926156060,/articles/37271928155665,
+/articles/18699938690588,/articles/37271901264657,
+/articles/18700118735004,/articles/37271876877841,
+/articles/18699933529244,/articles/37271890668817,
+/articles/18699952697628,/articles/37271901438481,
+/articles/18699918226076,/articles/37271890756625,
+/articles/18699938987548,/articles/37271876985873,
+/articles/18699939011228,/articles/37271877017105,
+/articles/18699946207644,/articles/37271913427729,
+/articles/18699946227100,/articles/37271913441937,
+/articles/18699926549660,/articles/37271890879121,
+/articles/18699939099804,/articles/37271913481361,
+/articles/18699939113884,/articles/37271877139473,
+/articles/18699953063836,/articles/37271877181457,
+/articles/18699926764700,/articles/37271913775377,
+/articles/18699968995740,/articles/37271903218705,
+/articles/18699946466460,/articles/37271944438801,
+/articles/18699939388828,/articles/37271901863825,
+/articles/18699939411740,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700126936604,/articles/37271903407889,
+/articles/18700136001948,/articles/37271903516049,
+/articles/18699934204700,/articles/37271903470225,
+/articles/18699953282844,/articles/37271902006289,
+/articles/18699960492700,/articles/37271902164369,
+/articles/18699939542556,/articles/37271944798481,
+/articles/18699946848156,/articles/37271902240145,
+/articles/18699953499804,/articles/37271902277009,
+/articles/18699969481756,/articles/37271914190097,
+/articles/18699969503004,/articles/37271903808273,
+/articles/18699947036060,/articles/37271914249489,
+/articles/18699969624860,/articles/37271945009425,
+/articles/18699934769436,/articles/37271914313873,
+/articles/18699939946140,/articles/37271914413201,
+/articles/18699955633308,/articles/37271914464401,
+/articles/18699987483676,/articles/37271945251857,
+/articles/18699949611676,/articles/37271914565137,
+/articles/18699949642908,/articles/37271914604561,
+/articles/18699962998812,/articles/37271945365649,
+/articles/18699963042332,/articles/37271945442705,
+/articles/18699987750428,/articles/37271919641105,
+/articles/18699955996956,/articles/37271974516753,
+/articles/18699987873820,/articles/37271919712529,
+/articles/18699949910300,/articles/37271904498577,
+/articles/18699988032284,/articles/37271892234001,
+/articles/18699972338460,/articles/37271904637073,
+/articles/18699972379676,/articles/37271904669457,
+/articles/18699950205852,/articles/37271915109777,
+/articles/18699950238620,/articles/37271915177873,
+/articles/18699942765468,/articles/37271904773393,
+/articles/18699972519452,/articles/37271904786833,
+/articles/18699950340124,/articles/37271920170897,
+/articles/18700054918428,/articles/37271892622481,
+/articles/18700054947228,/articles/37271946159761,
+/articles/18699956521116,/articles/37271946207121,
+/articles/18699956578460,/articles/37271904980497,
+/articles/18700055000860,/articles/37271892727697,
+/articles/18700062206620,/articles/37271892746001,
+/articles/18699942973468,/articles/37271946412561,
+/articles/18699963942300,/articles/37271892889617,
+/articles/18699972973468,/articles/37271920555665,
+/articles/18699972986908,/articles/37271930654353,
+/articles/18699943293980,/articles/37271905356689,
+/articles/18699956974108,/articles/37271893031313,
+/articles/18699950847004,/articles/37271893062033,
+/articles/18699973160476,/articles/37271893194641,
+/articles/18699973179164,/articles/37271920970769,
+/articles/18699950947612,/articles/37271920998161,
+/articles/18700016098076,/articles/37271930996241,
+/articles/18700032024732,/articles/37271905776529,
+/articles/18699973289244,/articles/37271916515089,
+/articles/18699966337436,/articles/37271921195537,
+/articles/18700010577180,/articles/37271893487377,
+/articles/18699999925404,/articles/37271931218577,
+/articles/18700010643484,/articles/37271921339921,
+/articles/18699966466332,/articles/37271931308689,
+/articles/18699959346588,/articles/37271906133521,
+/articles/18699959380252,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700016286876,/articles/37271947486481,
+/articles/18700016319004,/articles/37271906218769,
+/articles/18700010778780,/articles/37271906257169,
+/articles/18699966651164,/articles/37271947663377,
+/articles/18699966682652,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700000120220,/articles/37271947724049,
+/articles/18699959549596,/articles/37271921780497,
+/articles/18699959579548,/articles/37271961155345,
+/articles/18699966813724,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699959664540,/articles/37271961217425,
+/articles/18699959693596,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699959734684,/articles/37271961269393,
+/articles/18700055120284,/articles/37271931887377,
+/articles/18699967049116,/articles/37271922044049,
+/articles/18699967083036,/articles/37271922069649,
+/articles/18700044395676,/articles/37271948235281,
+/articles/18699967115292,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699960010524,/articles/37271922225681,
+/articles/18699960069788,/articles/37271932199057,
+/articles/18700024142876,/articles/37271932221329,
+/articles/18700044448284,/articles/37271932256657,
+/articles/18700037058588,/articles/37271907090321,
+/articles/18699960144028,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700044517020,/articles/37271948706193,
+/articles/18699967408540,/articles/37271922554257,
+/articles/18699967480860,/articles/37271932580241,
+/articles/18700000278684,/articles/37271907370513,
+/articles/18700032475804,/articles/37271922721297,
+/articles/18700024323868,/articles/37271918358033,
+/articles/18700044674076,/articles/37271949017105,
+/articles/18699967564572,/articles/37271962117649,
+/articles/18699960349084,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699967634204,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700055185308,/articles/37271907624337,
+/articles/18700062355868,/articles/37271932889233,
+/articles/18699994006172,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699994075292,/articles/37271923159697,
+/articles/18699967878556,/articles/37271962432273,
+/articles/18699994153500,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699994253852,/articles/37271949558801,
+/articles/18699968017564,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699994360476,/articles/37271908189073,
+/articles/18699926368924,/articles/37271923472273,
+/articles/18699994395932,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699996406172,/articles/37271923616913,
+/articles/18700028668572,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700012738588,/articles/37271923679889,
+/articles/18699983009692,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700055270428,/articles/37271908456081,
+/articles/18699983066780,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699996566172,/articles/37271950115601,
+/articles/18700020699164,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700028903452,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700007460252,/articles/37271933692177,
+/articles/18699983344796,/articles/37271963160977,
+/articles/18700013123612,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699996899484,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700020970012,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700007723292,/articles/37271924217617,
+/articles/18700021088412,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700021135132,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700017086108,/articles/37271963477393,
+/articles/18700021159196,/articles/37271936869137,
+/articles/18699997163292,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18700021231900,/articles/37271934229009,
+/articles/18700045278236,/articles/37271950788113,
+/articles/18700008044060,/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/articles/18699926400412,/articles/37271963742737,
+/articles/18700029539484,/articles/37271963823121,
+/articles/18700008104220,/articles/37271934378385,
+/articles/18700013656732,/articles/37271937169297,
+/articles/18699997407900,/articles/37271924744721,
+/articles/18700029618076,/articles/37271963895313,
+/articles/18700008212892,/articles/37271937273873,
+/articles/18700008230044,/articles/37271951102737,
+/articles/18700008289180,/articles/37271924892177,
+/articles/18700013860252,/articles/37271951187985,
+/articles/18699997636508,/articles/37271909734801,
+/articles/18699997744156,/articles/37271909760017,
+/articles/18700021794972,/articles/37271925451281,
+/articles/18699984300188,/articles/37271925482129,
+/articles/18700008529820,/articles/37271935541265,
+/articles/18700010412828,/articles/37271964989841,
+/articles/19070332081948,/articles/37271952310801,
+/articles/18699945446044,/articles/37271935722513,
+/articles/18699942458140,/articles/37271978058897,
+/articles/18699942487708,/articles/37271978083473,
+/articles/18700055357724,/articles/37271926237201,
+/articles/18700013779612,/articles/37271926263953,
+/articles/18700021555100,/articles/37271952481169,
+/articles/18700033317020,/articles/37271938814481,
+/articles/18700055755164,/articles/37271952711953,
+/articles/18700064708636,/articles/37271938889361,
+/articles/18700044892444,/articles/37271965468305,
+/articles/18700044919324,/articles/37271939028369,
+/articles/18700000638236,/articles/37271965550609,
+/articles/18700032854300,/articles/37271939081617,
+/articles/18700074021276,/articles/37271978469393,
+/articles/18700000881052,/articles/37271939217169,
+/articles/18700033057948,/articles/37271939249553,
+/articles/18700017284380,/articles/37271978616721,
+/articles/18700077966876,/articles/37271978653073,
+/articles/18700001002780,/articles/37271939380369,
+/articles/18700017512348,/articles/37271926900241,
+/articles/18700045551388,/articles/37271970026769,
+/articles/18700025218844,/articles/37271926965777,
+/articles/18700033430684,/articles/37271970093713,
+/articles/18700017674012,/articles/37271927026065,
+/articles/18700061420316,/articles/37271953274769,
+/articles/18700061467036,/articles/37271970256273,
+/articles/18700061505052,/articles/37271978989457,
+/articles/18700061547164,/articles/37271966081041,
+/articles/18700054512796,/articles/37271979039249,
+/articles/18700054561692,/articles/37271953461393,
+/articles/18700054593564,/articles/37271953513873,
+/articles/18700054624668,/articles/37271927333137,
+/articles/18700054749980,/articles/37271927371025,
+/articles/18700061944988,/articles/37271927414673,
+/articles/18700055417372,/articles/37271979296657,
+/articles/18700062630428,/articles/37271927504401,
+/articles/18700062681372,/articles/37271970689169,
+/articles/18700062762908,/articles/37271940208785,
+/articles/18700062804764,/articles/37271994675857,
+/articles/18700062832668,/articles/37271979430929,
+/articles/18700078060956,/articles/37271966660625,
+/articles/18700051818908,/articles/37271954020241,
+/articles/18700074256668,/articles/37271979566225,
+/articles/18700090051612,/articles/37271971067665,
+/articles/18700074430492,/articles/37271971126161,
+/articles/18700065149596,/articles/37271971203601,
+/articles/18700078482460,/articles/37271967036049,
+/articles/18700052247964,/articles/37271940937233,
+/articles/18700052274332,/articles/37271995142929,
+/articles/18700078685852,/articles/37271954494993,
+/articles/18700090673692,/articles/37271967170321,
+/articles/18700052601244,/articles/37271980023569,
+/articles/18980587061404,/articles/37271971508113,
+/articles/18700090760476,/articles/37271980145553,
+/articles/18700065638684,/articles/37271971587857,
+/articles/18700075021340,/articles/37271967452561,
+/articles/18700078925468,/articles/37271954812049,
+/articles/18980618449692,/articles/37271995564433,
+/articles/18980587105436,/articles/37271980341009,
+/articles/18980522429340,/articles/37271980385937,
+/articles/18700090891932,/articles/37271971862929,
+/articles/18700090916380,/articles/37271971890065,
+/articles/18700065917852,/articles/37271967713041,
+/articles/18700075247772,/articles/37271980498961,
+/articles/18700075266588,/articles/37271980552337,
+/articles/18700075293212,/articles/37271955142161,
+/articles/18700091198364,/articles/37271941857169,
+/articles/18700098815004,/articles/37271972183441,
+/articles/18700091264412,/articles/37271941955857,
+/articles/18700079365660,/articles/37271996106385,
+/articles/18700061061916,/articles/37271980855313,
+/articles/18700068351516,/articles/37271972468881,
+/articles/18700093623580,/articles/37271972536337,
+/articles/18700099549468,/articles/37271996410001,
+/articles/18980567551644,/articles/37271981202065,
+/articles/18980567627804,/articles/37271942397329,
+/articles/18980595344028,/articles/37271972717073,
+/articles/18980586818332,/articles/37271955696785,
+/articles/18980567741724,/articles/37271942500241,
+/articles/18980579856796,/articles/37271942563217,
+/articles/18980580006044,/articles/37271955860753,
+/articles/18700099585820,/articles/37271955905169,
+/articles/18980618528924,/articles/37271981644945,
+/articles/18980618558236,/articles/37271973048337,
+/articles/18980611451804,/articles/37271956062097,
+/articles/18980580376604,/articles/37271973152017,
+/articles/18980618685852,/articles/37271981802001,
+/articles/18980587333148,/articles/37271942935825,
+/articles/18980595968028,/articles/37271997224593,
+/articles/18980611623196,/articles/37271997251089,
+/articles/18980596020892,/articles/37271956241681,
+/articles/18980587483292,/articles/37271943130513,
+/articles/18980611780636,/articles/37271968855953,
+/articles/18980602001308,/articles/37271968881297,
+/articles/18700096099996,/articles/37271997446929,
+/articles/18700118836764,/articles/37271956430353,
+/articles/18700096205212,/articles/37271973729681,
+/articles/18700128599452,/articles/37271997621777,
+/articles/18700128636188,/articles/37271982387345,
+/articles/18700096304412,/articles/37271943585809,
+/articles/18700096342940,/articles/37271969187601,
+/articles/18700122693916,/articles/37271943638929,
+/articles/18700107488412,/articles/37271969300369,
+/articles/18700120237852,/articles/37271997868305,
+/articles/18700122221852,/articles/37271969367953,
+/articles/18700109728028,/articles/37271982657425,
+/articles/18700122299036,/articles/37271998011665,
+/articles/18700131039132,/articles/37271986348817,
+/articles/18700085129372,/articles/37271986375185,
+/articles/18700098604444,/articles/37271982851217,
+/articles/18700098649756,/articles/37271986410897,
+/articles/18700122528924,/articles/37271957075345,
+/articles/18700098721436,/articles/37271986464401,
+/articles/18700122590236,/articles/37271974516753,
+/articles/18700110132124,/articles/37271974573713,
+/articles/18700085762844,/articles/37271974643601,
+/articles/18700085790876,/articles/37272011574161,
+/articles/18700131841308,/articles/37271986768913,
+/articles/18700099305500,/articles/37271986796433,
+/articles/18700110703644,/articles/37271998625169,
+/articles/18700123216796,/articles/37271983377553,
+/articles/18700115731228,/articles/37271957585297,
+/articles/18700132023580,/articles/37271983470097,
+/articles/18700123321756,/articles/37271998836241,
+/articles/18700099489820,/articles/37271983537937,
+/articles/18700132344604,/articles/37271999013009,
+/articles/18700111173532,/articles/37271983735697,
+/articles/18700099737116,/articles/37272012135057,
+/articles/18700148038428,/articles/37271999111185,
+/articles/18700116198684,/articles/37271987293073,
+/articles/18700111288988,/articles/37271957981201,
+/articles/18700132509084,/articles/37271999234193,
+/articles/18700136858012,/articles/37271975416209,
+/articles/18700116379932,/articles/37272012392593,
+/articles/18700136947612,/articles/37271975568273,
+/articles/18700138820764,/articles/37271984144145,
+/articles/18700125733020,/articles/37271987605393,
+/articles/18700138882588,/articles/37271984209297,
+/articles/18700101872156,/articles/37271958314769,
+/articles/18700153467804,/articles/37271999549969,
+/articles/18700125858076,/articles/37271984317329,
+/articles/18700118527004,/articles/37272012673297,
+/articles/18700102041756,/articles/37271987800209,
+/articles/18700139093020,/articles/37271984440849,
+/articles/18700102079644,/articles/37271984470801,
+/articles/18700119648796,/articles/37272012827537,
+/articles/18700147354140,/articles/37271958646545,
+/articles/18700102149020,/articles/37271976044433,
+/articles/18700102200348,/articles/37271984665617,
+/articles/18700139253660,/articles/37271976100625,
+/articles/18700126159516,/articles/37272000017809,
+/articles/18700153553180,/articles/37271988141073,
+/articles/18700118887580,/articles/37271976217873,
+/articles/18700118936988,/articles/37271958942737,
+/articles/18700171709596,/articles/37272013229585,
+/articles/18700171736860,/articles/37272000257297,
+/articles/18700141950876,/articles/37271985020817,
+/articles/18700118996124,/articles/37272000384529,
+/articles/18700102494876,/articles/37271988545937,
+/articles/18700150592924,/articles/37271985221137,
+/articles/18700188365596,/articles/37272013571601,
+/articles/18700171849372,/articles/37272000610705,
+/articles/18700126452636,/articles/37272000699281,
+/articles/18700139585052,/articles/37272000762897,
+/articles/18700119139740,/articles/37271976769809,
+/articles/18700119206300,/articles/37271976840849,
+/articles/18700150674588,/articles/37271988967953,
+/articles/18700126624796,/articles/37271959703313,
+/articles/18700119342364,/articles/37271959775377,
+/articles/18700155585052,/articles/37271959816465,
+/articles/18700102873244,/articles/37272014089873,
+/articles/18700135803164,/articles/37272014222865,
+/articles/18700119491356,/articles/37272014294673,
+/articles/18700103013660,/articles/37272001325969,
+/articles/18700140071708,/articles/37271977321105,
+/articles/18700188498204,/articles/37271989412241,
+/articles/18700188533148,/articles/37271977366161,
+/articles/37271946159761,/hc/,https://contentsquare.atlassian.net/browse/CEDOCS-647
+/articles/37271904498577,/hc/,https://contentsquare.atlassian.net/browse/CEDOCS-646
+/articles/37271853972113,/hc/,https://contentsquare.atlassian.net/browse/CEDOCS-645
+/articles/37271730564369,/hc/,https://contentsquare.atlassian.net/browse/CEDOCS-644
+/articles/37271927371025,/hc/,https://contentsquare.atlassian.net/browse/CEDOCS-642
+,,CATEGORIES - redirect from uxanalyser to new contentsquare (Heap brand)
+/categories/13662488537116,/categories/36055118613393,Getting Started
+/categories/13662503249308,/categories/36055091489809,Session Replay
+/categories/15388188612764,/categories/36055091489809,[Classic] Session Replay -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/categories/13662511495964,/categories/36055091543441,Data Management
+/categories/13662503329692,/categories/36055135276305,Data Types
+/categories/13662526554396,/categories/36055135281681,Charts
+/categories/13662503366300,/categories/36055091582737,Chart Examples
+/categories/13662503377308,/categories/36055113522833,Dashboard Templates
+/categories/13662526602908,/categories/36055098627601,Analysis Guides
+/categories/13662450358940,/categories/36055091628177,Administration
+/categories/13662526646044,/categories/36055135326481,Integrations
+/categories/13662503474844,/categories/36055118751633,Heap Connect
+/categories/13662495321500,/categories/36055091645329,Data Privacy
+/categories/14649464714396,/categories/36055091653777,Chat with Sense
+/categories/18706228073884,/categories/36055135348625,Beta
+,,SECTIONS - redirect from uxanalyser to new contentsquare (Heap brand)
+/sections/18706191919004,/sections/36055193274257,Beta
+/sections/15388233910300,/categories/36055091489809,[Classic] Popular  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/14650038549020,/categories/36055091645329,"Popular doesn't exist, so redirect to parent category"
+/sections/14650033660572,/categories/36055118751633,"Popular doesn't exist, so redirect to parent category"
+/sections/14650012896540,/categories/36055135326481,"Popular doesn't exist, so redirect to parent category"
+/sections/14649977627804,/categories/36055091628177,"Popular doesn't exist, so redirect to parent category"
+/sections/14649975023132,/categories/36055098627601,"Popular doesn't exist, so redirect to parent category"
+/sections/14649903153564,/categories/36055113522833,"Popular doesn't exist, so redirect to parent category"
+/sections/14649945708828,/categories/36055091582737,"Popular doesn't exist, so redirect to parent category"
+/sections/14649897846940,/categories/36055135276305,"Popular doesn't exist, so redirect to parent category"
+/sections/14649926109724,/categories/36055091543441,"Popular doesn't exist, so redirect to parent category"
+/sections/14649868617244,/categories/36055091489809,"Popular doesn't exist, so redirect to parent category"
+/sections/14649820953244,/categories/36055135281681,"Popular doesn't exist, so redirect to parent category"
+/sections/14649467931548,/sections/36055193455633,Participating in the Beta
+/sections/14649507577244,/sections/36055193467921,Chat with Sense Privacy and Security
+/sections/14649466291356,/sections/36055193472529,Chat with Sense FAQs
+/sections/15388234647580,/categories/36055091489809,[Classic] Session Replay Overview  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662864548252,/sections/36055227054353,Privacy Features
+/sections/13662864498460,/sections/36055206561425,Heap Connect Guide
+/sections/13662836450204,/sections/36055215089681,A/B Testing & Personalization
+/sections/13662864228764,/sections/36055206583697,Data Governance
+/sections/13662819617436,/sections/36055200112017,Any Team
+/sections/13662805670684,/sections/36055200117009,Any Team
+/sections/13662800348060,/sections/36055227111313,Account Health
+/sections/13662800264476,/sections/36055227114769,Chart Types
+/sections/13662863909532,/sections/36055200134673,Visual labeling
+/sections/13662800150556,/sections/36055200142481,Code & Framework Management
+/sections/13662863780252,/sections/36055220389393,Session Replay Overview
+/sections/13662785550364,/sections/36055237009809,How Heap Works
+/sections/15388211756956,/categories/36055091489809,[Classic] Session Replay Data Privacy  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662836689820,/sections/36055237019025,Industry Updates
+/sections/13662836645660,/sections/36055200193809,Sample Analysis
+/sections/13662805762076,/sections/36055227196689,Attribution Platform
+/sections/13662836408476,/sections/36055227210513,Team Management
+/sections/13662800455452,/sections/36055206710929,Product
+/sections/13662836277148,/sections/36055206732561,Product
+/sections/13662819439260,/sections/36055227244049,Conversion
+/sections/13662800269340,/sections/36055215248401,Chart Features
+/sections/13662819256476,/sections/36055227262993,Events
+/sections/13662800161180,/sections/36055227271953,React & DOM Minification
+/sections/13662863798812,/sections/36055200281489,Session Replay General FAQs
+/sections/13662819061660,/sections/36055227303697,Setting up Heap
+/sections/15388240924572,/categories/36055091489809,[Classic] Session Replay Known Issues  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662847820828,/sections/36055215304337,Data Deletion
+/sections/13662864508060,/sections/36055227323793,Data Warehouses
+/sections/13662864310556,/sections/36055227328017,Commerce Platform
+/sections/13662805727388,/sections/36055227332753,Secure Access
+/sections/13662819677212,/sections/36055237243409,Marketing
+/sections/13662847402396,/sections/36055206856081,Customer Success
+/sections/13662800366492,/sections/36055206872593,Engagement
+/sections/13662847238300,/sections/36055215363857,Organize & Share Data
+/sections/13662819260444,/sections/36055227378705,Segments
+/sections/13662863882268,/sections/36055227389841,Managing Sessions
+/sections/13662785668892,/sections/36055237285137,Session Replay Data Capture FAQs
+/sections/13662805267996,/sections/36055227411601,Getting Started FAQs
+/sections/15388193764252,/categories/36055091489809,[Classic] Session Replay Caching & Crawling FAQs  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662847830684,/sections/36055227426961,Data Privacy FAQs
+/sections/13662847778588,/sections/36055200457873,Heap Connect: Getting Started FAQs
+/sections/13662819802268,/sections/36055200467601,Customer Feedback
+/sections/13662836427676,/sections/36055227455249,Date & Time FAQs
+/sections/13662819681820,/sections/36055227465873,Customer Success
+/sections/13662864164252,/sections/36055215451537,Marketing
+/sections/13662847338140,/sections/36055227488145,Retention
+/sections/13662864041372,/sections/36055215465617,Usage Over Time Chart FAQs
+/sections/13662785831068,/sections/36055207040529,Properties
+/sections/13662863892380,/sections/36055227514257,Data Management Features
+/sections/13662785678108,/sections/36055207055761,Session Replay Site Compatibility FAQs
+/sections/13662805272348,/sections/36055207063953,Compatibility FAQs
+/sections/15388236533020,/categories/36055091489809,[Classic] Session Replay Site Compatibility FAQs  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662800755228,/sections/36055227549713,Heap Connect: Troubleshooting FAQs
+/sections/13662819810204,/sections/36055207088785,CRM
+/sections/13662836441244,/sections/36055200573073,Administration FAQs
+/sections/13662864210972,/sections/36055215597073,Support & Education
+/sections/13662805621660,/sections/36055207157009,Analysis FAQs
+/sections/13662864063132,/sections/36055237552273,Funnel Chart FAQs
+/sections/13662785846044,/sections/36055200620177,Snapshots
+/sections/13662863901852,/sections/36055227655185,Data Management FAQs
+/sections/13662863837724,/sections/36055207191825,Session Replay Caching & Crawling FAQs
+/sections/13662863767964,/sections/36055220838417,Account Settings FAQs
+/sections/15388238989468,/categories/36055091489809,[Classic] Session Replay Data Capture FAQs  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662820019100,/sections/36055200657041,S3 Integration FAQs
+/sections/13662864341660,/sections/36055200663697,Customer Data Platform
+/sections/13662864222492,/sections/36055200666769,Sales
+/sections/13662836254748,/sections/36055227723537,Date & Time FAQs
+/sections/13662847268636,/sections/36055237661713,Retention Chart FAQs
+/sections/13662819289116,/sections/36055227741201,Event FAQs
+/sections/13662819177372,/sections/36055237682449,Session Replay Known Issues
+/sections/15388235235228,/categories/36055091489809,[Classic] Session Replay General FAQs  -> Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/sections/13662847583900,/sections/36055207259025,Customer Success
+/sections/13662836261660,/sections/36055207267985,Unexpected Results
+/sections/13662847306780,/sections/36055227780497,Heatmap Chart FAQs
+/sections/13662805497756,/sections/36055227787793,Segments FAQs
+/sections/13662800142364,/sections/36055200771601,Session Replay Data Privacy
+/sections/13662847594652,/sections/36055200801169,Data Enrichment
+/sections/13662805520028,/sections/36055215792529,Properties FAQs
+/sections/13662805821980,/sections/36055207324177,Data Warehouses & Data Lake
+/sections/13662847212572,/sections/36055200830993,Snapshots FAQs
+/sections/13662864394268,/sections/36055221027473,Email Marketing
+/sections/13662836547868,/sections/36055227869329,Marketing Automation
+/sections/13662819885980,/sections/36055221036561,Other
+/sections/13662819894684,/sections/36055215834001,Payments
+/sections/13662836592540,/sections/36055207368721,Pipelines
+/sections/13662805898524,/sections/36055237840529,Reverse ETL
+/sections/13662819947932,/sections/36055207380625,Session Replay
+/sections/13662864463772,/sections/36055221084561,SSO (Single Sign-On)
+/sections/13662836627100,/sections/36055207404561,User Onboarding & Adoption
+/sections/13662836635676,/sections/36055227943441,Integrations FAQs
+,,ARTICLES - redirect from old WP URLs directly to new contentsquare (Heap brand) - skipping extra uxanalyser redirect
+/getting-started/how-heap-works/what-is-heap-and-how-do-i-get-an-account-,https://help.heap.io/hc/en-us/articles/37271878455825,
+/getting-started/how-heap-works/autocaptured-data,https://help.heap.io/hc/en-us/articles/37271985221137,
+/getting-started/how-heap-works/understanding-heap-s-data-model,https://help.heap.io/hc/en-us/articles/37272013571601,
+/getting-started/how-heap-works/before-installing--key-considerations,https://help.heap.io/hc/en-us/articles/37272000610705,
+/getting-started/how-heap-works/installation-guides,https://help.heap.io/hc/en-us/articles/37271989412241-Installation-Guides,
+/getting-started/how-heap-works/tracking-web-custom-events-client-side-vs--server-side,https://help.heap.io/hc/en-us/articles/37271959816465,
+/getting-started/how-heap-works/how-can-i-check-if-heap-is-installed-correctly-on-my-website-,https://help.heap.io/hc/en-us/articles/37271988967953,
+/getting-started/how-heap-works/what-is-contentsquare-,https://help.heap.io/hc/en-us/articles/37271928112529,
+/getting-started/how-heap-works/heap-s-security-disclosure-policy,https://help.heap.io/hc/en-us/articles/37271977366161,
+/getting-started/account-settings-faqs/what-version-of-heap-do-i-have/,https://help.heap.io/hc/en-us/articles/37271885534353,
+/session-replay/session-replay-data-capture-faqs/crash-events-in-session-replay-mobile-only/,https://help.heap.io/hc/en-us/articles/37271935722513,
+/chart-examples/analysis-faqs/how-do-i-find-users-or-sessions-with-server-side-events/,https://help.heap.io/hc/en-us/articles/37271885557265,
+/charts/usage-over-time-chart-faqs/how-do-i-filter-results-to-only-include-days-with-full-data/,https://help.heap.io/hc/en-us/articles/37271912942609,
+/uncategorized/error-events-in-session-replay/,https://help.heap.io/hc/en-us/articles/37271927987729,
+/charts/funnel-chart-faqs/what-are-the-differences-between-user-account-and-session-funnels/,https://help.heap.io/hc/en-us/articles/37271890477073,
+/session-replay/session-replay-overview/session-replay-upgrade-guide/,https://help.heap.io/hc/en-us/articles/37271876707345,
+/getting-started/how-heap-works/what-is-contentsquare/,https://help.heap.io/hc/en-us/articles/37271928112529,
+/ai-copilot/ai-copilot-beta/do-i-need-to-agree-to-the-supplementary-ai-terms-before-i-can-access-ai-copilot/,https://help.heap.io/hc/en-us/articles/37271963526673,
+/ai-copilot/ai-copilot-beta/can-you-provide-a-word-version-of-the-supplementary-ai-terms-can-you-accept-changes-to-the-supplementary-ai-terms/,https://help.heap.io/hc/en-us/articles/37271928155665,
+/ai-copilot/ai-copilot-beta/can-i-opt-out-of-the-ai-copilot-beta-if-i-change-my-mind/,https://help.heap.io/hc/en-us/articles/37271901264657,
+/ai-copilot/ai-copilot-beta/are-you-planning-on-charging-money-for-ai-copilot/,https://help.heap.io/hc/en-us/articles/37271876844561,
+/ai-copilot/ai-copilot-beta/what-is-the-term-of-the-ai-copilot-beta-will-the-beta-convert-automatically-to-a-paid-service/,https://help.heap.io/hc/en-us/articles/37271890668817,
+/ai-copilot/ai-copilot-privacy-security/has-ai-copilot-been-developed-by-heap-or-a-third-party/,https://help.heap.io/hc/en-us/articles/37271902849937,
+/ai-copilot/ai-copilot-privacy-security/what-data-is-heap-sending-to-openai-how-is-this-data-handled/,https://help.heap.io/hc/en-us/articles/37271901438481,
+/ai-copilot/ai-copilot-privacy-security/are-you-using-my-data-to-train-openais-large-language-models/,https://help.heap.io/hc/en-us/articles/37271890756625,
+/ai-copilot/ai-copilot-privacy-security/how-is-ai-copilot-making-sure-my-data-is-protected/,https://help.heap.io/hc/en-us/articles/37271850607761,
+/ai-copilot/ai-copilot-privacy-security/could-another-heap-customer-identify-or-access-our-data-by-asking-a-question-to-ai-copilot/,https://help.heap.io/hc/en-us/articles/37271923472273,
+/ai-copilot/ai-copilot-privacy-security/will-using-ai-copilot-impact-my-compliance-with-gdpr/,https://help.heap.io/hc/en-us/articles/37271963742737,
+/ai-copilot/ai-copilot-privacy-security/is-ai-copilot-using-chat-gpt-or-chat-gpt-enterprise/,https://help.heap.io/hc/en-us/articles/37271876985873,
+/ai-copilot/ai-copilot-privacy-security/can-i-trust-the-accuracy-of-ai-copilot-is-there-a-way-to-flag-when-an-incorrect-response-is-provided/,https://help.heap.io/hc/en-us/articles/37271877017105,
+/ai-copilot/ai-copilot-privacy-security/who-owns-the-inputs-and-outputs-of-ai-copilot/,https://help.heap.io/hc/en-us/articles/37271913427729,
+/ai-copilot/ai-copilot-privacy-security/who-can-access-the-input-and-output-data-within-heap/,https://help.heap.io/hc/en-us/articles/37271913441937,
+/ai-copilot/ai-copilot-general-faqs/what-is-ai-copilot/,https://help.heap.io/hc/en-us/articles/37271890879121,
+/ai-copilot/ai-copilot-privacy-security/will-the-input-and-output-data-of-ai-copilot-go-into-training-a-general-model-that-can-be-used-by-other-customers/,https://help.heap.io/hc/en-us/articles/37271913481361,
+/ai-copilot/ai-copilot-general-faqs/how-does-ai-copilot-work/,https://help.heap.io/hc/en-us/articles/37271877139473,
+/charts/chart-types/pages-overview/,https://help.heap.io/hc/en-us/articles/37271877156625,
+/data-types/events/transaction-event-overview/,https://help.heap.io/hc/en-us/articles/37271877181457,
+/integrations/data-warehouses/data-warehouses-overview/,https://help.heap.io/hc/en-us/articles/37271903218705,
+/getting-started/getting-started-faqs/will-heap-slow-down-my-site/,https://help.heap.io/hc/en-us/articles/37271944438801,
+/getting-started/getting-started-faqs/my-developer-set-up-an-api-but-im-not-seeing-any-data-what-do-i-do/,https://help.heap.io/hc/en-us/articles/37271928786577,
+/getting-started/compatibility-faqs/do-heaps-mobile-sdks-support-visual-labeling/,https://help.heap.io/hc/en-us/articles/37271913775377,
+/chart-examples/engagement/calculate-customer-lifetime-value-clv/,https://help.heap.io/hc/en-us/articles/37271901863825,
+/classic-session-replay/classic-session-replay-faqs/classic-what-happens-if-i-go-over-my-session-replay-limit/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/what-happens-if-i-go-over-my-session-replay-limit/,https://help.heap.io/hc/en-us/articles/37271903470225,
+/chart-examples/analysis-faqs/how-long-are-chart-results-cached/,https://help.heap.io/hc/en-us/articles/37271902006289,
+/data-types/event-faqs/how-is-the-web-hierarchy-event-populated/,https://help.heap.io/hc/en-us/articles/37271929028241,
+/data-privacy/data-privacy-faqs/can-i-set-up-selective-pii-inclusion-instead-of-redaction-an-allowlist/,https://help.heap.io/hc/en-us/articles/37271902164369,
+/data-types/segments-faqs/how-do-i-filter-for-bot-traffic/,https://help.heap.io/hc/en-us/articles/37271944798481,
+/data-types/segments-faqs/how-do-i-filter-for-activity-by-power-users/,https://help.heap.io/hc/en-us/articles/37271903715857,
+/data-types/segments-faqs/how-do-i-filter-for-activity-by-internal-users-employees/,https://help.heap.io/hc/en-us/articles/37271902240145,
+/data-types/segments-faqs/how-do-i-filter-for-activity-from-my-accounts/,https://help.heap.io/hc/en-us/articles/37271902277009,
+/data-types/segments-faqs/how-do-i-filter-for-activity-by-my-biggest-spenders/,https://help.heap.io/hc/en-us/articles/37271914190097,
+/data-types/event-faqs/why-did-my-event-stop-working/,https://help.heap.io/hc/en-us/articles/37271903808273,
+/data-types/properties-faqs/whats-the-difference-between-each-of-the-mobile-library-properties/,https://help.heap.io/hc/en-us/articles/37271914249489,
+/session-replay/session-replay-overview/rage-clicks-in-session-replay/,https://help.heap.io/hc/en-us/articles/37271929261713,
+/classic-session-replay/classic-session-replay-overview/classic-rage-clicks-in-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/data-types/events/rage-clicks-overview/,https://help.heap.io/hc/en-us/articles/37271945009425,
+/chart-examples/analysis-faqs/how-do-i-share-a-chart/,https://help.heap.io/hc/en-us/articles/37271914313873,
+/classic-session-replay/classic-session-replay-overview/classic-how-can-i-share-session-replays/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/how-can-i-share-session-replays/,https://help.heap.io/hc/en-us/articles/37271914413201,
+/heap-connect/heap-connect-faqs/what-is-a-join-key/,https://help.heap.io/hc/en-us/articles/37271914464401,
+/chart-examples/conversion/why-is-my-my-funnel-conversion-rate-different-from-my-journey-conversion-rate/,https://help.heap.io/hc/en-us/articles/37271945251857,
+/heap-administration/administration-faqs/can-i-rename-the-main-project/,https://help.heap.io/hc/en-us/articles/37271945292433,
+/classic-session-replay/classic-session-replay-faqs/classic-what-do-the-face-icons-mean/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/what-do-the-face-icons-mean/,https://help.heap.io/hc/en-us/articles/37271914565137,
+/data-types/properties-faqs/in-what-order-are-conditional-properties-evaluated/,https://help.heap.io/hc/en-us/articles/37271914604561,
+/chart-examples/analysis-faqs/what-does-no-data-or-no-results-mean/,https://help.heap.io/hc/en-us/articles/37271945365649,
+/charts/chart-types/acquisition-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271945442705,
+/analysis-guides/support-education/docs-overview/,https://help.heap.io/hc/en-us/articles/37271919641105,
+/data-management/managing-sessions/how-are-anonymous-mobile-users-tracked-across-sessions/,https://help.heap.io/hc/en-us/articles/37271945554321,
+/data-management/managing-sessions/how-do-server-side-events-impact-session-behavior/,https://help.heap.io/hc/en-us/articles/37271945589649,
+/getting-started/getting-started-faqs/how-does-heap-identify-one-user-from-another-on-mobile/,https://help.heap.io/hc/en-us/articles/37271919712529,
+/integrations/other/facebook-ads-integration/,https://help.heap.io/hc/en-us/articles/37271904498577,
+/charts/chart-types/sessions-overview/,https://help.heap.io/hc/en-us/articles/37271978058897,
+/dashboard-templates/any-team/data-validation/,https://help.heap.io/hc/en-us/articles/37271978083473,
+/charts/chart-types/engagement-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271892234001,
+/data-management/data-management-features/data-history/,https://help.heap.io/hc/en-us/articles/37271837236113,
+/heap-connect/heap-connect-troubleshooting-faqs/why-are-there-duplicate-event-ids-in-the-all-events-view-in-my-data-warehouse/,https://help.heap.io/hc/en-us/articles/37271929896977,
+/data-types/properties/stateful-vs-stateless-properties/,https://help.heap.io/hc/en-us/articles/37271904637073,
+/getting-started/getting-started-faqs/how-do-i-stop-ad-blockers-from-preventing-event-autocapture/,https://help.heap.io/hc/en-us/articles/37271904669457,
+/charts/heatmap-chart-faq/do-heatmaps-work-with-a-shadow-dom/,https://help.heap.io/hc/en-us/articles/37271915109777,
+/charts/heatmap-chart-faq/why-did-the-background-image-of-my-heatmap-change/,https://help.heap.io/hc/en-us/articles/37271915177873,
+/charts/heatmap-chart-faq/why-doesnt-my-heatmap-background-image-line-up-with-the-overlay/,https://help.heap.io/hc/en-us/articles/37271904773393,
+/charts/heatmap-chart-faq/how-far-back-can-i-set-the-date-range-for-a-heatmap/,https://help.heap.io/hc/en-us/articles/37271904786833,
+/heap-connect/s3-faqs/what-triggers-a-full-sync-for-tables-in-s3/,https://help.heap.io/hc/en-us/articles/37271915387537,
+/heap-connect/s3-faqs/how-do-i-setup-encryption-with-s3/,https://help.heap.io/hc/en-us/articles/37271920170897,
+/heap-connect/s3-faqs/does-an-s3-schema-change-initiate-a-full-sync/,https://help.heap.io/hc/en-us/articles/37271946207121,
+/heap-connect/s3-faqs/how-often-is-the-schema-of-each-table-expected-to-change/,https://help.heap.io/hc/en-us/articles/37271868821777,
+/heap-connect/s3-faqs/do-sync-failures-restart-themselves-or-do-they-need-manual-intervention/,https://help.heap.io/hc/en-us/articles/37271904980497,
+/heap-connect/s3-faqs/how-can-i-tell-if-an-s3-sync-is-completed-for-today/,https://help.heap.io/hc/en-us/articles/37271946412561,
+/charts/chart-types/charts-overview/,https://help.heap.io/hc/en-us/articles/37271837981201,
+/heap-connect/s3-faqs/what-is-the-numeric-value-appended-to-each-sync-folder/,https://help.heap.io/hc/en-us/articles/37271905157393,
+/session-replay/session-replay-overview/session-replay-privacy-settings/,https://help.heap.io/hc/en-us/articles/37271869018129,
+/classic-session-replay/classic-popular-session-replay/classic-session-replay-privacy-and-security-settings/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/integrations/user-guides/walkme-integration/,https://help.heap.io/hc/en-us/articles/37271853972113,
+/session-replay/session-replay-faqs/how-long-does-it-take-for-replays-to-appear/,https://help.heap.io/hc/en-us/articles/37271892889617,
+/classic-session-replay/classic-session-replay-faqs/classic-how-long-does-it-take-for-replays-to-appear/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/chart-examples/analysis-faqs/excluding-internal-users-from-analysis/,https://help.heap.io/hc/en-us/articles/37271920555665,
+/data-types/snapshots/tracking-drag-and-drop-events/,https://help.heap.io/hc/en-us/articles/37271930654353,
+/data-management/data-management-faqs/can-i-merge-two-users-identity/,https://help.heap.io/hc/en-us/articles/37271905356689,
+/data-management/data-management-faqs/how-do-i-filter-for-my-own-traffic-in-live-data-feed/,https://help.heap.io/hc/en-us/articles/37271893031313,
+/getting-started/getting-started-faqs/does-heap-support-webhooks/,https://help.heap.io/hc/en-us/articles/37271893062033,
+/heap-administration/administration-faqs/can-i-share-heap-dashboards-externally/,https://help.heap.io/hc/en-us/articles/37271905578129,
+/chart-examples/engagement/how-to-create-a-power-user-curve/,https://help.heap.io/hc/en-us/articles/37271893194641,
+/chart-examples/analysis-faqs/why-is-filter-group-by-missing-certain-properties/,https://help.heap.io/hc/en-us/articles/37271920970769,
+/getting-started/getting-started-faqs/how-do-i-get-real-time-data-in-heap/,https://help.heap.io/hc/en-us/articles/37271920998161,
+/integrations/integrations-faqs/how-do-i-change-the-join-key-for-my-integration/,https://help.heap.io/hc/en-us/articles/37271931048721,
+/data-privacy/data-privacy-faqs/how-to-limit-heap-cookie-size/,https://help.heap.io/hc/en-us/articles/37271866870545,
+/data-management/data-management-faqs/im-not-seeing-data-in-the-referrer-property-for-sessions-that-should-have-referrer-data/,https://help.heap.io/hc/en-us/articles/37271916515089,
+/getting-started/getting-started-faqs/heap-push-is-not-a-function-console-error/,https://help.heap.io/hc/en-us/articles/37271905856913,
+/chart-examples/unexpected-results/what-determines-when-an-event-is-counted-towards-one-day-instead-of-the-next-day/,https://help.heap.io/hc/en-us/articles/37271921195537,
+/data-management/data-management-faqs/why-are-we-missing-data-from-a-specific-customer-company/,https://help.heap.io/hc/en-us/articles/37271916611089,
+/integrations/integrations-faqs/which-integrations-support-using-non-email-join-keys/,https://help.heap.io/hc/en-us/articles/37271893590673,
+/chart-examples/unexpected-results/why-are-my-cvr-chart-results-different-from-funnel-results/,https://help.heap.io/hc/en-us/articles/37271931308689,
+/getting-started/how-heap-works/what-is-heap-and-how-do-i-get-an-account/,https://help.heap.io/hc/en-us/articles/37271878455825,
+/getting-started/getting-started-faqs/heap-support-offerings/,https://help.heap.io/hc/en-us/articles/37271906133521,
+/classic-session-replay/classic-session-replay-data-privacy/classic-how-do-i-prevent-session-replay-from-capturing-certain-data-such-as-passwords-and-credit-card-numbers/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/data-privacy/privacy-features/capture-controls/,https://help.heap.io/hc/en-us/articles/37271854858385,
+/classic-session-replay/classic-session-replay-data-privacy/classic-how-do-i-block-bot-behavior-from-being-captured-in-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/data-privacy/privacy-features/audit-log/,https://help.heap.io/hc/en-us/articles/37271947663377,
+/classic-session-replay/classic-session-replay-faqs/classic-does-session-replay-load-at-the-same-time-as-heap/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/does-session-replay-load-at-the-same-time-as-heap/,https://help.heap.io/hc/en-us/articles/37271921780497,
+/session-replay/session-replay-overview/session-replay-infosec-checklist/,https://help.heap.io/hc/en-us/articles/37271961155345,
+/classic-session-replay/classic-popular-session-replay/classic-session-replay-infosec-checklist/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-data-privacy/what-privacy-settings-does-session-replay-inherit-from-heap/,https://help.heap.io/hc/en-us/articles/37271961217425,
+/classic-session-replay/classic-session-replay-data-privacy/classic-what-privacy-settings-does-session-replay-inherit-from-heap/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-data-privacy/how-do-i-prevent-session-replay-from-capturing-certain-data-such-as-passwords-and-credit-card-numbers/,https://help.heap.io/hc/en-us/articles/37271961269393,
+/session-replay/session-replay-data-privacy/how-do-i-block-bot-behavior-from-being-captured-in-session-replay/,https://help.heap.io/hc/en-us/articles/37271867763217,
+/classic-session-replay/classic-session-replay-data-privacy/classic-i-accidentally-captured-pii-in-a-session-replay-what-do-i-do/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-data-privacy/i-accidentally-captured-pii-in-a-session-replay-what-do-i-do/,https://help.heap.io/hc/en-us/articles/37271922044049,
+/session-replay/session-replay-known-issues/why-do-i-get-a-something-went-wrong-error-when-trying-to-load-my-replay/,https://help.heap.io/hc/en-us/articles/37271922069649,
+/classic-session-replay/classic-session-replay-known-issues/classic-why-do-i-get-a-something-went-wrong-error-when-trying-to-load-my-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/classic-session-replay/classic-popular-session-replay/classic-why-am-i-missing-certain-replays-that-i-know-i-should-have/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-known-issues/why-am-i-missing-certain-replays-that-i-know-i-should-have/,https://help.heap.io/hc/en-us/articles/37271922225681,
+/classic-session-replay/classic-popular-session-replay/classic-why-is-my-session-replay-not-loading-right-ex-text-borders-or-other-page-content-missing/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-known-issues/why-is-my-session-replay-not-loading-right-ex-text-borders-or-other-page-content-missing/,https://help.heap.io/hc/en-us/articles/37271932199057,
+/session-replay/session-replay-caching-crawling-faqs/how-often-is-my-site-cached-crawled-in-session-replay/,https://help.heap.io/hc/en-us/articles/37271961738897,
+/classic-session-replay/classic-session-replay-caching-crawling-faqs/classic-how-often-is-my-site-cached-crawled-in-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-known-issues/why-cant-i-see-what-users-are-typing-into-forms/,https://help.heap.io/hc/en-us/articles/37271922554257,
+/classic-session-replay/classic-session-replay-known-issues/classic-why-cant-i-see-what-users-are-typing-into-forms/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-caching-crawling-faqs/can-i-trigger-a-manual-re-crawl-of-my-site/,https://help.heap.io/hc/en-us/articles/37271932580241,
+/classic-session-replay/classic-session-replay-caching-crawling-faqs/classic-can-i-trigger-a-manual-re-crawl-of-my-site/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-caching-crawling-faqs/if-my-site-is-updated-will-replays-from-before-the-site-update-show-the-old-or-new-site-look/,https://help.heap.io/hc/en-us/articles/37271962117649,
+/classic-session-replay/classic-session-replay-caching-crawling-faqs/classic-if-my-site-is-updated-will-replays-from-before-the-site-update-show-the-old-or-new-site-look/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/classic-session-replay/classic-session-replay-site-compatibility-faqs/classic-how-does-session-replay-work-on-a-single-page-application-spa-site/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-site-compatibility-faqs/how-does-session-replay-work-on-a-single-page-application-spa-site/,https://help.heap.io/hc/en-us/articles/37271962216081,
+/classic-session-replay/classic-session-replay-site-compatibility-faqs/classic-how-does-session-replay-work-with-dynamically-generated-css/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-site-compatibility-faqs/how-does-session-replay-work-with-dynamically-generated-css/,https://help.heap.io/hc/en-us/articles/37271907787409,
+/session-replay/session-replay-site-compatibility-faqs/how-do-i-exclude-dynamically-generated-css-selectors/,https://help.heap.io/hc/en-us/articles/37271923159697,
+/classic-session-replay/classic-session-replay-site-compatibility-faqs/classic-how-do-i-exclude-dynamically-generated-css-selectors/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/classic-session-replay/classic-session-replay-data-capture-faqs/classic-can-i-choose-where-to-capture-sessions-from-selectively/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-data-capture-faqs/can-i-choose-where-to-capture-sessions-from-selectively/,https://help.heap.io/hc/en-us/articles/37271962432273,
+/classic-session-replay/classic-session-replay-data-capture-faqs/classic-can-i-opt-out-of-all-input-fields/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-data-capture-faqs/can-i-opt-out-of-all-input-fields/,https://help.heap.io/hc/en-us/articles/37271949558801,
+/session-replay/session-replay-data-capture-faqs/can-session-replay-capture-client-side-track-events/,https://help.heap.io/hc/en-us/articles/37271962493073,
+/classic-session-replay/classic-session-replay-data-capture-faqs/classic-can-session-replay-capture-client-side-track-events/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/are-you-recording-my-users-screens/,https://help.heap.io/hc/en-us/articles/37271908189073,
+/classic-session-replay/classic-session-replay-faqs/classic-are-you-recording-my-users-screens/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/classic-session-replay/classic-session-replay-faqs/classic-do-session-replay-tools-track-third-party-data/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/do-session-replay-tools-track-third-party-data/,https://help.heap.io/hc/en-us/articles/37271923597201,
+/session-replay/session-replay-faqs/will-session-replay-slow-down-my-site/,https://help.heap.io/hc/en-us/articles/37271923616913,
+/classic-session-replay/classic-session-replay-faqs/classic-will-session-replay-slow-down-my-site/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/do-i-need-end-user-consent-for-session-replay/,https://help.heap.io/hc/en-us/articles/37271923679889,
+/classic-session-replay/classic-session-replay-faqs/classic-do-i-need-end-user-consent-for-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/can-i-change-the-sample-rate-on-certain-pages/,https://help.heap.io/hc/en-us/articles/37271933528337,
+/classic-session-replay/classic-session-replay-faqs/classic-can-i-change-the-sample-rate-on-certain-pages/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/heap-help-session-replay-sample-rate/,https://help.heap.io/hc/en-us/articles/37271950115601,
+/classic-session-replay/classic-session-replay-faqs/classic-how-is-the-sample-rate-defined-and-applied/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/how-do-i-delete-or-download-a-session-replay/,https://help.heap.io/hc/en-us/articles/37271923929233,
+/classic-session-replay/classic-session-replay-faqs/classic-how-do-i-delete-or-download-a-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/classic-session-replay/classic-session-replay-faqs/classic-how-does-session-replay-work-if-there-is-an-iframe-on-the-page/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/how-does-session-replay-work-if-there-is-an-iframe-on-the-page/,https://help.heap.io/hc/en-us/articles/37271933692177,
+/classic-session-replay/classic-popular-session-replay/classic-how-do-i-get-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/what-is-session-replay-in-heap-and-how-do-i-get-it/,https://help.heap.io/hc/en-us/articles/37271885924369,
+/session-replay/session-replay-overview/where-can-i-watch-session-replays-in-heap/,https://help.heap.io/hc/en-us/articles/37271963160977,
+/classic-session-replay/classic-session-replay-overview/classic-where-can-i-watch-session-replays-in-heap/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/classic-session-replay/classic-session-replay-faqs/classic-does-session-replay-support-the-wildcard-character/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-faqs/does-session-replay-support-the-wildcard-character/,https://help.heap.io/hc/en-us/articles/37271908824081,
+/classic-session-replay/classic-session-replay-overview/classic-what-does-session-replay-capture/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/what-does-session-replay-capture/,https://help.heap.io/hc/en-us/articles/37271924217617,
+/classic-session-replay/classic-session-replay-overview/classic-how-long-are-session-replays-stored/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/how-long-are-session-replays-stored/,https://help.heap.io/hc/en-us/articles/37271933962897,
+/classic-session-replay/classic-session-replay-overview/classic-what-browsers-does-session-replay-support/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/what-browsers-does-session-replay-support/,https://help.heap.io/hc/en-us/articles/37271963446033,
+/classic-session-replay/classic-session-replay-overview/classic-how-soon-after-its-been-captured-can-i-watch-a-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/how-soon-after-its-been-captured-can-i-watch-a-session-replay/,https://help.heap.io/hc/en-us/articles/37271936869137,
+/classic-session-replay/classic-session-replay-overview/classic-how-is-a-session-defined-in-session-replay/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/how-is-a-session-defined-in-session-replay/,https://help.heap.io/hc/en-us/articles/37271934229009,
+/classic-session-replay/classic-session-replay-overview/classic-what-is-auryc-and-why-did-heap-acquire-it/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/session-replay/session-replay-overview/what-cookies-does-session-replay-set/,https://help.heap.io/hc/en-us/articles/37271872515217,
+/classic-session-replay/classic-session-replay-overview/classic-what-cookies-does-session-replay-set/,https://help.heap.io/hc/en-us/categories/36055091489809,Note: straight redirect to Session Replay category as the [Classic] category was archived in the old instance
+/integrations/marketing-automation/klaviyo-integration/,https://help.heap.io/hc/en-us/articles/37271963823121,
+/dashboard-templates/audience-overview/,https://help.heap.io/hc/en-us/articles/37271934378385,
+/dashboard-templates/site-overview/,https://help.heap.io/hc/en-us/articles/37271937169297,
+/dashboard-templates/any-team/mobile-app-overview/,https://help.heap.io/hc/en-us/articles/37271924744721,
+/dashboard-templates/nps-overview/,https://help.heap.io/hc/en-us/articles/37271963895313,
+/dashboard-templates/blog-performance/,https://help.heap.io/hc/en-us/articles/37271937273873,
+/dashboard-templates/quiz-engagement-impact/,https://help.heap.io/hc/en-us/articles/37271951102737,
+/dashboard-templates/promotion-engagement-impact/,https://help.heap.io/hc/en-us/articles/37271926263953,
+/dashboard-templates/subscription-retention/,https://help.heap.io/hc/en-us/articles/37271952481169,
+/dashboard-templates/audience-overview-web-app/,https://help.heap.io/hc/en-us/articles/37271924892177,
+/dashboard-templates/product/measure-your-feature-adoption/,https://help.heap.io/hc/en-us/articles/37271933692177,
+/dashboard-templates/dashboard-templates/measure-your-feature-adoption/,https://help.heap.io/hc/en-us/articles/37271933692177,
+/dashboard-templates/product/measure-feature-engagement-and-impact/,https://help.heap.io/hc/en-us/articles/37271909734801,
+/dashboard-templates/dashbaord-templates/measure-feature-engagement-and-impact/,https://help.heap.io/hc/en-us/articles/37271909734801,
+/dashboard-templates/measure-your-campaign-email-performance/,https://help.heap.io/hc/en-us/articles/37271879974161,
+/dashboard-templates/product/measure-your-in-app-guides/,https://help.heap.io/hc/en-us/articles/37271840359441,
+/dashboard-templates/dashboard-templates/measure-your-in-app-guides/,https://help.heap.io/hc/en-us/articles/37271840359441,
+/dashboard-templates/measure-your-baseline-email-performance/,https://help.heap.io/hc/en-us/articles/37271855957777,
+/dashboard-templates/product/measure-your-baseline-retention-performance/,https://help.heap.io/hc/en-us/articles/37271909760017,
+/dashboard-templates/product/measure-your-baseline-activation-performance/,https://help.heap.io/hc/en-us/articles/37271925451281,
+/dashboard-templates/dashboard-templates/measure-your-baseline-activation-performance/,https://help.heap.io/hc/en-us/articles/37271925451281,
+/dashboard-templates/measure-checkout-performance/,https://help.heap.io/hc/en-us/articles/37271925482129,
+/dashboard-templates/measure-baseline-acquisition-performance/,https://help.heap.io/hc/en-us/articles/37271935541265,
+/dashboard-templates/ecommerce-metrics-overview/,https://help.heap.io/hc/en-us/articles/37271964989841,
+/heap-connect/heap-connect-troubleshooting-faqs/why-dont-i-see-initial-user-properties-in-heap-connect/,https://help.heap.io/hc/en-us/articles/37271905439121,
+/analysis-guides/popular-analysis-guides/resurrect-inactive-users-to-boost-adoption/,https://help.heap.io/hc/en-us/articles/37271872778897,
+/analysis-guides/marketing-analysis-guides/target-customers-for-marketing-campaigns-based-on-average-order-quantity/,https://help.heap.io/hc/en-us/articles/37271930996241,
+/analysis-guides/product-analysis-guides/test-the-impact-of-different-shipping-method-options/,https://help.heap.io/hc/en-us/articles/37271905776529,
+/analysis-guides/product-analysis-guides/measure-retention-across-different-user-verticals/,https://help.heap.io/hc/en-us/articles/37271893487377,
+/analysis-guides/marketing-analysis-guides/understand-how-marketing-channels-correlate-with-customer-retention/,https://help.heap.io/hc/en-us/articles/37271931218577,
+/analysis-guides/product-analysis-guides/measure-support-burden/,https://help.heap.io/hc/en-us/articles/37271921339921,
+/analysis-guides/customer-success-analysis-guides/identify-at-risk-customers/,https://help.heap.io/hc/en-us/articles/37271947486481,
+/analysis-guides/product-analysis-guides/optimize-my-activation-funnel/,https://help.heap.io/hc/en-us/articles/37271906218769,
+/dashboard-templates/how-easy-is-it-to-navigate-my-homepage/,https://help.heap.io/hc/en-us/articles/37271906257169,
+/analysis-guides/any-team-analysis-guides/combine-historical-user-data-in-heap/,https://help.heap.io/hc/en-us/articles/37271947724049,
+/analysis-guides/popular-analysis-guides/identify-users-who-drop-off-during-sign-up/,https://help.heap.io/hc/en-us/articles/37271948235281,
+/analysis-guides/popular-analysis-guides/identify-what-visitors-are-doing-before-conversion/,https://help.heap.io/hc/en-us/articles/37271932221329,
+/analysis-guides/any-team-analysis-guides/determine-top-events-to-define/,https://help.heap.io/hc/en-us/articles/37271932256657,
+/analysis-guides/sales-analysis-guides/know-which-prospects-to-focus-sales-efforts-on/,https://help.heap.io/hc/en-us/articles/37271907090321,
+/analysis-guides/product-analysis-guides/measure-marketings-impact-on-conversion/,https://help.heap.io/hc/en-us/articles/37271948706193,
+/analysis-guides/marketing-analysis-guides/measure-quiz-completions-impact-on-conversion/,https://help.heap.io/hc/en-us/articles/37271907370513,
+/analysis-guides/popular-analysis-guides/using-a-b-testing-to-improve-usage/,https://help.heap.io/hc/en-us/articles/37271922721297,
+/analysis-guides/any-team-analysis-guides/measure-activation-time-from-sign-up-to-onboarding/,https://help.heap.io/hc/en-us/articles/37271918358033,
+/analysis-guides/any-team-analysis-guides/ecommerce-demand-analysis/,https://help.heap.io/hc/en-us/articles/37271949017105,
+/analysis-guides/popular-analysis-guides/setting-up-usage-alerting/,https://help.heap.io/hc/en-us/articles/37271713373713,
+/analysis-guides/popular-analysis-guides/measure-push-notification-performance/,https://help.heap.io/hc/en-us/articles/37271764662673,
+/dashboard-templates/increase-usage-of-key-features/,https://help.heap.io/hc/en-us/articles/37271764722193,
+/analysis-guides/marketing-analysis-guides/identify-top-referral-candidates/,https://help.heap.io/hc/en-us/articles/37271705393809,
+/data-privacy/data-privacy-faqs/how-do-i-hide-sensitive-elements-within-heap/,https://help.heap.io/hc/en-us/articles/37271952750737,
+/data-privacy/data-privacy-faqs/how-do-i-remove-or-block-the-collection-of-ip-or-geolocation-information/,https://help.heap.io/hc/en-us/articles/37271965468305,
+/data-privacy/data-privacy-faqs/how-do-i-get-heap-to-ignore-data-from-certain-ip-addresses/,https://help.heap.io/hc/en-us/articles/37271939028369,
+/heap-connect/heap-connect-faqs/how-do-i-get-data-out-of-heap/,https://help.heap.io/hc/en-us/articles/37271965550609,
+/data-privacy/data-privacy-faqs/what-cookies-does-heap-set-and-what-are-they-used-for/,https://help.heap.io/hc/en-us/articles/37271939081617,
+/data-privacy/data-deletion/user-deletion-with-postman/,https://help.heap.io/hc/en-us/articles/37271872899985,
+/data-privacy/data-deletion/how-do-i-delete-end-user-data-in-heap/,https://help.heap.io/hc/en-us/articles/37271963477393,
+/data-privacy/privacy-features/using-heap-to-comply-with-data-privacy-legislation/,https://help.heap.io/hc/en-us/articles/37271887185041,
+/heap-connect/heap-connect-faqs/can-i-sync-to-more-than-one-warehouse-via-heap-connect/,https://help.heap.io/hc/en-us/articles/37271978534801,
+/heap-connect/heap-connect-faqs/what-happens-when-i-change-the-name-of-a-synced-event-or-category-in-heap-connect/,https://help.heap.io/hc/en-us/articles/37271939217169,
+/heap-connect/heap-connect-faqs/where-is-the-session_time-column/,https://help.heap.io/hc/en-us/articles/37271939249553,
+/heap-connect/heap-connect-troubleshooting-faqs/why-are-constraints-not-applied-to-the-tables/,https://help.heap.io/hc/en-us/articles/37271978616721,
+/heap-connect/heap-connect-troubleshooting-faqs/why-is-a-given-event_id-included-more-than-once-on-the-all_events-table/,https://help.heap.io/hc/en-us/articles/37271950788113,
+/heap-connect/heap-connect-faqs/can-i-create-views-within-the-heap-schema/,https://help.heap.io/hc/en-us/articles/37271965781137,
+/heap-connect/heap-connect-faqs/can-i-adjust-the-sync-start-time-or-anchor-time/,https://help.heap.io/hc/en-us/articles/37271939380369,
+/heap-connect/heap-connect-faqs/how-can-i-improve-redshift-query-performance/,https://help.heap.io/hc/en-us/articles/37271857943313,
+/heap-connect/sample-analysis/common-queries/,https://help.heap.io/hc/en-us/articles/37271897811473,
+/heap-connect/heap-connect-guide/heap-connect-guide-overview/,https://help.heap.io/hc/en-us/articles/37271926900241,
+/heap-connect/heap-connect-guide/data-schema/,https://help.heap.io/hc/en-us/articles/37271938814481,
+/heap-connect/heap-connect-guide/heap-connect-managing-data-syncing/,https://help.heap.io/hc/en-us/articles/37271970026769,
+/heap-connect/heap-connect-guide/heap-connect-table-relationships-and-joining-with-other-data/,https://help.heap.io/hc/en-us/articles/37271926965777,
+/heap-connect/heap-connect-guide/identity-resolution/,https://help.heap.io/hc/en-us/articles/37271970093713,
+/heap-connect/heap-connect-guide/heap-connect-initial-table-syncs-bigquery-redshift-snowflake-only/,https://help.heap.io/hc/en-us/articles/37271927026065,
+/heap-connect/heap-connect-guide/heap-connect-sync-frequency/,https://help.heap.io/hc/en-us/articles/37271656852753,
+/integrations/user-guides/appcues/,https://help.heap.io/hc/en-us/articles/37271726314001,
+/integrations/user-guides/chameleon/,https://help.heap.io/hc/en-us/articles/37271726725777,
+/integrations/customer-feedback/delighted/,https://help.heap.io/hc/en-us/articles/37271681747345,
+/integrations/testing-and-personalization/ab-tasty/,https://help.heap.io/hc/en-us/articles/37271658523921,
+/integrations/testing-and-personalization/kameleoon-integration/,https://help.heap.io/hc/en-us/articles/37271696644625,
+/integrations/testing-and-personalization/launchdarkly/,https://help.heap.io/hc/en-us/articles/37271730564369,
+/integrations/testing-and-personalization/monetate/,https://help.heap.io/hc/en-us/hc,Archived in old HC
+/integrations/testing-and-personalization/optimizely-x/,https://help.heap.io/hc/en-us/articles/37271697524753,
+/integrations/testing-and-personalization/qubit/,https://help.heap.io/hc/en-us/articles/37271864526481,
+/integrations/testing-and-personalization/optimizely-full-stack-integration/,https://help.heap.io/hc/en-us/articles/37271890418961,
+/integrations/testing-and-personalization/oracle-maxymiser/,https://help.heap.io/hc/en-us/articles/37271953247505,
+/integrations/testing-and-personalization/visual-website-optimizer-vwo/,https://help.heap.io/hc/en-us/articles/37271882531473,
+/integrations/session-replay-integrations/fullstory/,https://help.heap.io/hc/en-us/articles/37271953274769,
+/integrations/pipelines/fivetran-integration/,https://help.heap.io/hc/en-us/articles/37271970256273,
+/integrations/pipelines/stitch-integration/,https://help.heap.io/hc/en-us/articles/37271978989457,
+/integrations/payments/shopify-integration/,https://help.heap.io/hc/en-us/articles/37271966081041,
+/integrations/payments/stripe/,https://help.heap.io/hc/en-us/articles/37271851354385,
+/integrations/data-enrichment/clearbit/,https://help.heap.io/hc/en-us/articles/37271979039249,
+/integrations/other/event-webhooks/,https://help.heap.io/hc/en-us/articles/37271953461393,
+/integrations/reverse-etl/looker-actions-integration/,https://help.heap.io/hc/en-us/articles/37271953513873,
+/integrations/other/zapier/,https://help.heap.io/hc/en-us/articles/37271927333137,
+/integrations/marketing-automation/autopilot/,https://help.heap.io/hc/en-us/articles/37271853756945,
+/integrations/marketing-automation/braze-integration/,https://help.heap.io/hc/en-us/articles/37271854124817,
+/integrations/marketing-automation/eloqua/,https://help.heap.io/hc/en-us/articles/37271927371025,
+/integrations/marketing-automation/iterable-integration/,https://help.heap.io/hc/en-us/articles/37271866902417,
+/integrations/marketing-automation/marketo/,https://help.heap.io/hc/en-us/articles/37271927414673,
+/integrations/crm/hubspot/,https://help.heap.io/hc/en-us/articles/37271854479249,
+/integrations/email-marketing/mailchimp/,https://help.heap.io/hc/en-us/articles/37271854522001,
+/integrations/email-marketing/mandrill/,https://help.heap.io/hc/en-us/articles/37271892622481,
+/integrations/email-marketing/salesforce-marketing-cloud-data-out/,https://help.heap.io/hc/en-us/articles/37271946159761,
+/integrations/email-marketing/salesforce-marketing-cloud-data-in/,https://help.heap.io/hc/en-us/articles/37271857838609,
+/integrations/marketing-automation/sendgrid/,https://help.heap.io/hc/en-us/articles/37271892727697,
+/integrations/data-warehouses/bigquery/,https://help.heap.io/hc/en-us/articles/37271892746001,
+/integrations/data-warehouses/snowflake/,https://help.heap.io/hc/en-us/articles/37271931887377,
+/integrations/data-warehouses/redshift/,https://help.heap.io/hc/en-us/articles/37271819218065,
+/integrations/data-warehouses/s3/,https://help.heap.io/hc/en-us/articles/37271907624337,
+/integrations/data-warehouses/databricks-integration-guide/,https://help.heap.io/hc/en-us/articles/37271932889233,
+/integrations/customer-success-integrations/zendesk/,https://help.heap.io/hc/en-us/articles/37271908456081,
+/integrations/user-guides/intercom/,https://help.heap.io/hc/en-us/articles/37271842886545,
+/integrations/customer-data-platform/evergage/,https://help.heap.io/hc/en-us/articles/37271926237201,
+/integrations/customer-data-platform/segment-integration/,https://help.heap.io/hc/en-us/articles/37271940046993,
+/integrations/customer-data-platform/tealium/,https://help.heap.io/hc/en-us/articles/37271979296657,
+/integrations/crm/salesforce/,https://help.heap.io/hc/en-us/articles/37271842912913,
+/integrations/attribution-platform/attribution/,https://help.heap.io/hc/en-us/articles/37271927479441,
+/chart-examples/conversion/track-marketing-campaign-effectiveness/,https://help.heap.io/hc/en-us/articles/37271927504401,
+/chart-examples/conversion/improve-your-marketing-conversion-rate/,https://help.heap.io/hc/en-us/articles/37271970689169,
+/chart-examples/conversion/understand-attribution/,https://help.heap.io/hc/en-us/articles/37271814629649,
+/chart-examples/conversion/google-ads-manual-auto-tagging-best-practices/,https://help.heap.io/hc/en-us/articles/37271940208785,
+/chart-examples/account-health/manage-your-accounts/,https://help.heap.io/hc/en-us/articles/37271994675857,
+/chart-examples/engagement/troubleshoot-customer-issues/,https://help.heap.io/hc/en-us/articles/37271979430929,
+/chart-examples/engagement/determine-support-strategy/,https://help.heap.io/hc/en-us/articles/37271952711953,
+/chart-examples/popular-analysis-examples/how-does-heap-measure-daily-weekly-and-monthly-active-users/,https://help.heap.io/hc/en-us/articles/37271938889361,
+/data-types/events/i-cant-get-visual-labeling-web-to-work-why/,https://help.heap.io/hc/en-us/articles/37271978469393,
+/chart-examples/date-time/what-does-average-time-between-measure/,https://help.heap.io/hc/en-us/articles/37271978653073,
+/chart-examples/analysis-faqs/what-does-other-mean-in-my-analysis-results/,https://help.heap.io/hc/en-us/articles/37271679735057,
+/data-management/data-management-faqs/how-do-i-figure-out-the-purpose-of-an-event-that-was-created-by-someone-else/,https://help.heap.io/hc/en-us/articles/37271656096657,
+/data-types/event-faqs/why-do-i-see-events-and-users-from-the-future/,https://help.heap.io/hc/en-us/articles/37271994732945,
+/data-types/properties-faqs/whats-the-difference-between-a-property-and-an-initial-property/,https://help.heap.io/hc/en-us/articles/37271966660625,
+/data-types/properties-faqs/how-do-i-get-the-marketing-channel-initial-marketing-channel-defined-properties/,https://help.heap.io/hc/en-us/articles/37271954020241,
+/data-types/properties-faqs/why-is-my-marketing-channel-or-initial-marketing-channel-property-not-classifying-traffic-as-expected/,https://help.heap.io/hc/en-us/articles/37271979534353,
+/data-types/properties-faqs/how-are-utm-parameters-captured/,https://help.heap.io/hc/en-us/articles/37271979566225,
+/chart-examples/date-time/how-do-i-measure-time-on-site-session-duration/,https://help.heap.io/hc/en-us/articles/37271719592977,
+/chart-examples/analysis-faqs/how-do-i-measure-the-nth-time-a-user-performed-an-action/,https://help.heap.io/hc/en-us/articles/37271940560017,
+/data-types/event-faqs/how-do-i-add-an-existing-snapshot-to-multiple-events/,https://help.heap.io/hc/en-us/articles/37271971067665,
+/data-management/data-management-faqs/why-does-the-user-id-change-or-not-appear-in-my-live-data-feed/,https://help.heap.io/hc/en-us/articles/37271966795025,
+/chart-examples/unexpected-results/why-does-a-ratio-or-conversion-rate-graph-have-different-results-in-a-table-chart/,https://help.heap.io/hc/en-us/articles/37271971126161,
+/chart-examples/analysis-faqs/what-is-the-max-size-of-csv-exports/,https://help.heap.io/hc/en-us/articles/37271940735505,
+/data-types/event-faqs/how-can-i-check-if-an-event-is-server-side-or-client-side/,https://help.heap.io/hc/en-us/articles/37271971203601,
+/heap-connect/heap-connect-troubleshooting-faqs/why-am-i-seeing-duplicate-events-or-session-ids/,https://help.heap.io/hc/en-us/articles/37271874442769,
+/data-types/event-faqs/why-would-the-timestamp-of-an-install-event-come-before-the-users-date-first-seen/,https://help.heap.io/hc/en-us/articles/37271967001233,
+/chart-examples/analysis-faqs/how-do-i-filter-out-none-null-results/,https://help.heap.io/hc/en-us/articles/37271967036049,
+/chart-examples/date-time/whats-the-difference-between-average-time-between-and-first-time-retention-and-how-should-i-use-them/,https://help.heap.io/hc/en-us/articles/37271940937233,
+/charts/usage-over-time-chart-faqs/how-do-i-see-time-spent-on-page/,https://help.heap.io/hc/en-us/articles/37271995142929,
+/chart-examples/analysis-faqs/how-do-i-track-my-bounce-rate-in-heap/,https://help.heap.io/hc/en-us/articles/37271971145745,
+/chart-examples/analysis-faqs/how-do-i-edit-chart-tables/,https://help.heap.io/hc/en-us/articles/37271885073169,
+/data-types/event-faqs/if-i-have-identical-event-definitions-which-one-wins-to-be-shown-in-users-view-or-live-view/,https://help.heap.io/hc/en-us/articles/37271927690385,
+/data-types/event-faqs/why-do-only-some-segment-events-get-a-segment-logo/,https://help.heap.io/hc/en-us/articles/37271941007633,
+/data-types/properties-faqs/i-dont-see-all-property-values-in-the-filter-drop-down-why-is-this/,https://help.heap.io/hc/en-us/articles/37271995209361,
+/chart-examples/unexpected-results/user-and-session-ids-arent-showing-up-correctly-when-i-import-csvs-into-excel-how-do-i-fix-this/,https://help.heap.io/hc/en-us/articles/37271954494993,
+/data-types/event-faqs/i-saw-a-custom-event-in-my-live-data-feed-but-i-cant-find-that-event-anywhere-in-heap/,https://help.heap.io/hc/en-us/articles/37271967170321,
+/chart-examples/unexpected-results/why-do-i-see-referrers-from-my-own-domain-in-heap/,https://help.heap.io/hc/en-us/articles/37271980023569,
+/chart-examples/unexpected-results/why-do-values-in-my-analysis-change-when-i-change-the-date-range/,https://help.heap.io/hc/en-us/articles/37271980096529,
+/chart-examples/date-time/i-see-session-time-in-the-users-view-but-not-in-other-parts-of-the-app-how-can-i-track-time-on-a-page-or-the-average-time-per-session/,https://help.heap.io/hc/en-us/articles/37271980145553,
+/chart-examples/unexpected-results/why-am-i-seeing-unusually-long-sessions-in-my-analysis/,https://help.heap.io/hc/en-us/articles/37271971587857,
+/data-types/snapshots-faqs/why-is-my-snapshot-not-collecting-data/,https://help.heap.io/hc/en-us/articles/37271971626641,
+/data-types/snapshots-faqs/why-do-pageview-snapshots-return-so-many-none-values/,https://help.heap.io/hc/en-us/articles/37271967452561,
+/chart-examples/unexpected-results/i-see-users-in-the-users-view-with-no-events-what-causes-this/,https://help.heap.io/hc/en-us/articles/37271954812049,
+/chart-examples/unexpected-results/why-is-the-count-in-my-funnel-different-from-the-count-in-my-usage-over-time-chart-2/,https://help.heap.io/hc/en-us/articles/37271955860753,
+/chart-examples/unexpected-results/why-is-the-count-in-my-funnel-different-from-the-count-unique-in-my-usage-over-time-chart-when-grouped-by-something/,https://help.heap.io/hc/en-us/articles/37271971890065,
+/chart-examples/unexpected-results/im-seeing-a-difference-in-data-between-heap-and-another-analytics-tool/,https://help.heap.io/hc/en-us/articles/37271901224721,
+/chart-examples/unexpected-results/why-are-some-ipad-sessions-showing-up-as-desktop-sessions-in-heap/,https://help.heap.io/hc/en-us/articles/37271980457873,
+/chart-examples/retention/see-what-users-did-before-doing-a-specific-event/,https://help.heap.io/hc/en-us/articles/37271967713041,
+/chart-examples/retention/see-what-users-did-after-doing-a-specific-event/,https://help.heap.io/hc/en-us/articles/37271980498961,
+/chart-examples/retention/see-what-time-of-day-your-customers-are-most-active/,https://help.heap.io/hc/en-us/articles/37271980552337,
+/chart-examples/retention/analyze-new-vs-returning-users/,https://help.heap.io/hc/en-us/articles/37271955142161,
+/chart-examples/engagement/understand-your-users-aha-moment/,https://help.heap.io/hc/en-us/articles/37271995912849,
+/chart-examples/engagement/compare-multiple-events-to-see-which-ones-have-been-done-most/,https://help.heap.io/hc/en-us/articles/37271941857169,
+/chart-examples/engagement/measure-the-average-time-between-two-events/,https://help.heap.io/hc/en-us/articles/37271955243281,
+/chart-examples/engagement/compare-groups-of-users-to-see-how-they-performed/,https://help.heap.io/hc/en-us/articles/37271941955857,
+/chart-examples/engagement/see-the-average-event-count-per-user-over-time/,https://help.heap.io/hc/en-us/articles/37271980794641,
+/chart-examples/conversion/calculate-conversion-rate-between-two-events/,https://help.heap.io/hc/en-us/articles/37271996106385,
+/chart-examples/conversion/see-how-long-it-takes-users-to-convert/,https://help.heap.io/hc/en-us/articles/37271980855313,
+/chart-examples/conversion/see-what-paid-marketing-efforts-influenced-conversion/,https://help.heap.io/hc/en-us/articles/37271942109969,
+/chart-examples/account-health/see-how-many-accounts-are-active-daily/,https://help.heap.io/hc/en-us/articles/37271972445841,
+/chart-examples/account-health/measure-engagement-of-paying-accounts/,https://help.heap.io/hc/en-us/articles/37271972468881,
+/chart-examples/account-health/track-account-based-kpis/,https://help.heap.io/hc/en-us/articles/37271968138641,
+/chart-examples/account-health/identify-high-risk-accounts/,https://help.heap.io/hc/en-us/articles/37271972536337,
+/charts/organize-and-share-data/share-charts-and-dashboards-within-your-organization/,https://help.heap.io/hc/en-us/articles/37271955578257,
+/charts/organize-and-share-data/schedule-email-reports-for-you-your-team/,https://help.heap.io/hc/en-us/articles/37271875549841,
+/charts/chart-features/explore-raw-events-page-overview/,https://help.heap.io/hc/en-us/articles/37271981202065,
+/charts/chart-features/chart-templates/,https://help.heap.io/hc/en-us/articles/37271899999633,
+/charts/chart-types/usage-over-time-overview/,https://help.heap.io/hc/en-us/articles/37271942397329,
+/charts/chart-types/funnel-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271972717073,
+/charts/usage-over-time-chart-faqs/how-do-i-customize-the-name-of-the-x-axis-or-y-axis-in-a-graph/,https://help.heap.io/hc/en-us/articles/37271955696785,
+/charts/chart-types/heatmap-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271942500241,
+/charts/chart-types/users-overview/,https://help.heap.io/hc/en-us/articles/37271942563217,
+/charts/funnel-chart-faqs/in-a-funnel-how-can-i-see-where-the-user-went-instead/,https://help.heap.io/hc/en-us/articles/37271996744337,
+/charts/funnel-chart-faqs/how-can-i-see-the-specific-people-that-converted-or-dropped-off-in-a-funnel/,https://help.heap.io/hc/en-us/articles/37271889520401,
+/charts/usage-over-time-chart-faqs/why-is-the-count-in-my-funnel-different-from-the-count-in-my-usage-over-time-chart/,https://help.heap.io/hc/en-us/articles/37271954892305,
+/charts/funnel-chart-faqs/why-am-i-seeing-more-funnel-conversions-after-applying-an-event-level-filter-and-a-group-by/,https://help.heap.io/hc/en-us/articles/37271900182033,
+/charts/funnel-chart-faqs/why-does-effort-analysis-show-0-interactions-between-steps-when-there-are-top-events-between-those-steps/,https://help.heap.io/hc/en-us/articles/37271971508113,
+/charts/chart-types/journeys-overview/,https://help.heap.io/hc/en-us/articles/37271995564433,
+/charts/chart-types/retention-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271980341009,
+/charts/retention-chart-faqs/why-does-the-count-of-users-whose-first-event-was-in-the-time-range-decrease-in-each-row-of-a-retention-chart/,https://help.heap.io/hc/en-us/articles/37271968526993,
+/charts/retention-chart-faqs/why-is-the-first-row-in-my-retention-chart-always-so-high/,https://help.heap.io/hc/en-us/hc,Archived in old HC
+/charts/chart-types/influence-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271981644945,
+/charts/chart-features/filters/,https://help.heap.io/hc/en-us/articles/37271973048337,
+/charts/chart-features/behavioral-properties/,https://help.heap.io/hc/en-us/articles/37271997013649,
+/charts/chart-features/group-by/,https://help.heap.io/hc/en-us/articles/37271956062097,
+/charts/chart-features/compare-groups-of-users/,https://help.heap.io/hc/en-us/articles/37271973152017,
+/charts/chart-features/usage-interval-analysis/,https://help.heap.io/hc/en-us/articles/37271981802001,
+/charts/chart-features/account-health-analysis/,https://help.heap.io/hc/en-us/articles/37271942935825,
+/charts/chart-features/active-usage-analysis/,https://help.heap.io/hc/en-us/articles/37271997224593,
+/charts/chart-features/period-over-period-analysis/,https://help.heap.io/hc/en-us/articles/37271997251089,
+/charts/chart-features/a-b-testing/,https://help.heap.io/hc/en-us/articles/37271956241681,
+/data-privacy/data-deletion/how-do-i-delete-data-from-heap/,https://help.heap.io/hc/en-us/articles/37271973357329,
+/charts/chart-features/chart-alerts/,https://help.heap.io/hc/en-us/articles/37271943130513,
+/charts/chart-features/best-practices-for-cross-platform-analysis/,https://help.heap.io/hc/en-us/articles/37271968855953,
+/data-privacy/data-privacy-faqs/when-i-delete-a-team-member-in-heap-what-happens-to-the-reports-and-definitions-they-created/,https://help.heap.io/hc/en-us/articles/37271968881297,
+/heap-administration/administration-faqs/how-do-i-check-heaps-server-status/,https://help.heap.io/hc/en-us/articles/37271973499921,
+/heap-administration/date-time-faqs/what-format-do-i-use-to-send-date-and-time-as-a-data-type-into-heap/,https://help.heap.io/hc/en-us/articles/37271997446929,
+/heap-administration/date-time-faqs/how-do-i-set-my-time-zone/,https://help.heap.io/hc/en-us/articles/37271973601553,
+/heap-administration/date-time-faqs/how-does-daylight-savings-time-affect-my-data/,https://help.heap.io/hc/en-us/articles/37271943371921,
+/heap-administration/secure-access/single-sign-on-aws/,https://help.heap.io/hc/en-us/articles/37271973729681,
+/heap-administration/secure-access/2fa/,https://help.heap.io/hc/en-us/articles/37271997621777,
+/heap-administration/secure-access/single-sign-on-azure/,https://help.heap.io/hc/en-us/articles/37271982387345,
+/heap-administration/secure-access/single-sign-on-google-apps/,https://help.heap.io/hc/en-us/articles/37271943585809,
+/heap-administration/secure-access/single-sign-on-okta/,https://help.heap.io/hc/en-us/articles/37271969187601,
+/integrations/sso-single-sign-on/jumpcloud-integration/,https://help.heap.io/hc/en-us/articles/37271969234961,
+/heap-administration/secure-access/single-sign-on-onelogin/,https://help.heap.io/hc/en-us/articles/37271969300369,
+/heap-administration/secure-access/scim-provisioning-onelogin/,https://help.heap.io/hc/en-us/articles/37271997868305,
+/heap-administration/secure-access/scim-provisioning-okta/,https://help.heap.io/hc/en-us/articles/37271969367953,
+/heap-administration/secure-access/saml-sso-integration-guide/,https://help.heap.io/hc/en-us/articles/37271982657425,
+/heap-administration/team-management/teammates-and-permissions/,https://help.heap.io/hc/en-us/articles/37271998011665,
+/heap-administration/team-management/teams-overview/,https://help.heap.io/hc/en-us/articles/37271982769425,
+/heap-administration/team-management/manage-project-access/,https://help.heap.io/hc/en-us/articles/37271986348817,
+/heap-administration/team-management/team-permissions-that-scale/,https://help.heap.io/hc/en-us/articles/37271986375185,
+/data-management/code-and-framework-management/html-css-best-practices/,https://help.heap.io/hc/en-us/articles/37271982851217,
+/data-management/code-and-framework-management/best-practices-for-code-changes/,https://help.heap.io/hc/en-us/articles/37271986410897,
+/data-management/code-and-framework-management/using-heap-with-popular-web-frameworks-libraries/,https://help.heap.io/hc/en-us/articles/37271957075345,
+/data-management/code-and-framework-management/using-heap-with-single-page-application-spa-websites/,https://help.heap.io/hc/en-us/articles/37271986464401,
+/data-management/managing-sessions/session-behavior/,https://help.heap.io/hc/en-us/articles/37271974516753,
+/data-management/managing-sessions/backgrounded-mobile-events/,https://help.heap.io/hc/en-us/articles/37271974573713,
+/data-management/react-dom-minification/using-heap-with-react-websites/,https://help.heap.io/hc/en-us/articles/37271972183441,
+/data-management/react-dom-minification/impact-of-dom-minification-on-heap/,https://help.heap.io/hc/en-us/articles/37271943638929,
+/data-management/react-dom-minification/general-strategies-for-using-heap-with-a-minified-dom/,https://help.heap.io/hc/en-us/articles/37271861236881,
+/data-management/react-dom-minification/react-styling-libraries-dom-minification/,https://help.heap.io/hc/en-us/articles/37271665284113,
+/data-privacy/industry-updates/heap-and-third-party-cookies/,https://help.heap.io/hc/en-us/articles/37271791675793,
+/data-privacy/industry-updates/heap-and-safari-itp/,https://help.heap.io/hc/en-us/articles/37271888219665,
+/data-management/data-management-features/dashboards-overview/,https://help.heap.io/hc/en-us/articles/37271898707473,
+/data-privacy/industry-updates/heap-and-samesite-cookies/,https://help.heap.io/hc/en-us/articles/37271844258961,
+/data-privacy/industry-updates/preparing-your-app-for-ios-14/,https://help.heap.io/hc/en-us/articles/37271792509329,
+/data-privacy/data-privacy-faqs/can-i-download-heaps-soc2-report/,https://help.heap.io/hc/en-us/articles/37271912857361,
+/data-management/data-management-faqs/how-do-i-capture-change-events-from-the-select2-library/,https://help.heap.io/hc/en-us/articles/37271986622225,
+/heap-administration/data-governance/data-governance-overview/,https://help.heap.io/hc/en-us/articles/37271974643601,
+/data-management/data-management-features/naming-conventions-overview/,https://help.heap.io/hc/en-us/articles/37272011574161,
+/heap-administration/data-governance/label-verification/,https://help.heap.io/hc/en-us/articles/37271986796433,
+/heap-administration/data-governance/event-repair-flow/,https://help.heap.io/hc/en-us/articles/37271998625169,
+/heap-administration/data-governance/dataset-cleanup/,https://help.heap.io/hc/en-us/articles/37271983377553,
+/heap-administration/data-governance/data-types-history/,https://help.heap.io/hc/en-us/articles/37271974893713,
+/heap-administration/data-governance/managing-events-segments-properties-reports/,https://help.heap.io/hc/en-us/articles/37271957585297,
+/heap-administration/data-governance/ongoing-maintenance/,https://help.heap.io/hc/en-us/articles/37271983470097,
+/data-management/data-management-features/shared-vs-personal-spaces/,https://help.heap.io/hc/en-us/articles/37271998836241,
+/data-types/events/events-overview/,https://help.heap.io/hc/en-us/articles/37271983537937,
+/data-management/data-management-features/projects-environments/,https://help.heap.io/hc/en-us/articles/37271831324945,
+/data-types/events/what-is-a-raw-event/,https://help.heap.io/hc/en-us/articles/37271996410001,
+/data-types/events/how-to-define-events-for-web-mobile-react-and-angular-apps/,https://help.heap.io/hc/en-us/articles/37271955905169,
+/data-types/events/does-heap-support-the-wildcard-character-in-event-definitions/,https://help.heap.io/hc/en-us/articles/37271998911249,
+/data-types/events/updating-and-organizing-events/,https://help.heap.io/hc/en-us/articles/37271927827345,
+/data-types/events/how-to-capture-multiple-versions-of-an-event/,https://help.heap.io/hc/en-us/articles/37271957764625,
+/data-types/events/how-to-combine-events-using-a-combo-event/,https://help.heap.io/hc/en-us/articles/37271999013009,
+/data-types/events/how-to-use-custom-events-to-build-new-events/,https://help.heap.io/hc/en-us/articles/37271983735697,
+/data-types/events/how-do-i-know-if-my-event-is-working/,https://help.heap.io/hc/en-us/articles/37272012135057,
+/data-types/events/archiving-deleting-and-restoring-events/,https://help.heap.io/hc/en-us/articles/37271987265937,
+/data-management/data-management-features/qa-events-with-live-data-feed/,https://help.heap.io/hc/en-us/articles/37271987293073,
+/data-types/properties/properties-overview/,https://help.heap.io/hc/en-us/articles/37271957981201,
+/data-types/properties/how-to-create-defined-properties/,https://help.heap.io/hc/en-us/articles/37271999234193,
+/data-types/properties/using-regex-to-define-formula-properties/,https://help.heap.io/hc/en-us/articles/37271975416209,
+/data-types/properties/updating-archiving-and-restoring-properties/,https://help.heap.io/hc/en-us/articles/37271999296017,
+/data-types/visual-labeling/visually-labeling-web/,https://help.heap.io/hc/en-us/articles/37272012392593,
+/data-types/visual-labeling/visually-labeling-events-android/,https://help.heap.io/hc/en-us/articles/37271975568273,
+/data-types/visual-labeling/visually-labeling-events-ios/,https://help.heap.io/hc/en-us/articles/37271984144145,
+/definitions/visual-labeling/define-events-with-visual-labeling-ios,https://help.heap.io/hc/en-us/articles/37271984144145,
+/data-types/visual-labeling/visually-labeling-ios/,https://help.heap.io/hc/en-us/articles/37271984144145,
+/data-types/segments/segments-overview/,https://help.heap.io/hc/en-us/articles/37271987605393,
+/data-types/snapshots/snapshots-overview/,https://help.heap.io/hc/en-us/articles/37271984209297,
+/data-types/snapshots/capture-size-of-item-when-added-to-cart-single-event-on-page-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271958314769,
+/data-types/visual-labeling/visually-labeling-events-react-native/,https://help.heap.io/hc/en-us/articles/37271958352785,
+/data-types/segments/updating-archiving-and-restoring-segments/,https://help.heap.io/hc/en-us/articles/37271984317329,
+/data-types/snapshots/capture-name-of-item-when-item-is-clicked-multiple-events-on-page-via-snapshots/,https://help.heap.io/hc/en-us/articles/37272012673297,
+/data-types/snapshots/capture-company-name-from-sign-up-form-text-input-field-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271987783825,
+/data-types/snapshots/capture-search-queries-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271987800209,
+/data-types/snapshots/capture-radio-form-value-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271984440849,
+/data-types/snapshots/capture-screen-dimensions-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271984470801,
+/data-types/snapshots/capture-screen-resolution-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271958617617,
+/data-types/snapshots/capture-orientation-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271958646545,
+/data-types/snapshots/using-snapshotted-data-in-custom-properties/,https://help.heap.io/hc/en-us/articles/37271976044433,
+/data-types/snapshots/pageview-snapshots/,https://help.heap.io/hc/en-us/articles/37271876877841,
+/data-management/data-management-features/migrating-your-website-platform-and-maintaining-continuity-of-data-in-heap/,https://help.heap.io/hc/en-us/articles/37271984665617,
+/data-management/data-management-features/pageview-suggestions/,https://help.heap.io/hc/en-us/articles/37271976100625,
+/getting-started/getting-started-faqs/how-does-heap-define-a-session/,https://help.heap.io/hc/en-us/articles/37272000017809,
+/getting-started/getting-started-faqs/how-does-heap-define-a-pageview/,https://help.heap.io/hc/en-us/articles/37271956430353,
+/getting-started/getting-started-faqs/can-i-customize-the-default-session-web-or-mobile-duration-length/,https://help.heap.io/hc/en-us/articles/37271958847377,
+/getting-started/getting-started-faqs/can-i-use-heap-and-google-analytics-at-the-same-time/,https://help.heap.io/hc/en-us/articles/37271976217873,
+/getting-started/getting-started-faqs/does-heap-support-multiple-projects-on-the-same-account/,https://help.heap.io/hc/en-us/articles/37271988264209,
+/getting-started/getting-started-faqs/how-does-heap-get-location-data/,https://help.heap.io/hc/en-us/articles/37271958942737,
+/getting-started/getting-started-faqs/can-i-tie-together-user-data-across-browsers-and-devices/,https://help.heap.io/hc/en-us/articles/37272000353297,
+/getting-started/getting-started-faqs/what-browsers-does-heap-support/,https://help.heap.io/hc/en-us/articles/37272000384529,
+/getting-started/getting-started-faqs/i-want-to-bring-mobile-data-into-heap-but-im-not-using-a-natively-supported-framework/,https://help.heap.io/hc/en-us/articles/37271988545937,
+/getting-started/getting-started-faqs/does-heap-autocapture-deep-linking-automatically/,https://help.heap.io/hc/en-us/articles/37272013464465,
+/getting-started/getting-started-faqs/how-does-heap-work-with-webviews/,https://help.heap.io/hc/en-us/articles/37271976666001,
+/getting-started/getting-started-faqs/how-do-i-identify-users-in-heap/,https://help.heap.io/hc/en-us/articles/37272000699281,
+/getting-started/getting-started-faqs/whats-the-difference-between-the-app-id-and-env-id-in-heap/,https://help.heap.io/hc/en-us/articles/37272000762897,
+/getting-started/getting-started-faqs/how-does-heap-differ-from-other-analytics-tools/,https://help.heap.io/hc/en-us/articles/37271976769809,
+/getting-started/compatibility-faqs/does-heap-work-with-multiple-domains-or-websites/,https://help.heap.io/hc/en-us/articles/37271985584273,
+/getting-started/compatibility-faqs/does-heap-work-well-with-single-page-web-apps-built-on-backbone-angular-and-other-frameworks/,https://help.heap.io/hc/en-us/articles/37271976840849,
+/getting-started/compatibility-faqs/does-heap-work-well-with-hybrid-mobile-frameworks/,https://help.heap.io/hc/en-us/articles/37271999111185,
+/getting-started/compatibility-faqs/does-heap-support-subresource-integrity-sri/,https://help.heap.io/hc/en-us/articles/37272000961809,
+/getting-started/compatibility-faqs/does-heap-support-amp-accelerated-mobile-pages/,https://help.heap.io/hc/en-us/articles/37271959703313,
+/getting-started/account-settings-faqs/how-can-i-see-my-plan-type-and-how-many-heap-sessions-ive-used/,https://help.heap.io/hc/en-us/articles/37272001023249,
+/getting-started/account-settings-faqs/where-do-i-manage-my-account-settings/,https://help.heap.io/hc/en-us/articles/37271959775377,
+/getting-started/account-settings-faqs/where-do-i-manage-my-personal-settings/,https://help.heap.io/hc/en-us/articles/37271977010321,
+/heap-administration/administration-faqs/how-do-i-update-the-email-address-associated-with-my-heap-account/,https://help.heap.io/hc/en-us/articles/37272014089873,
+/getting-started/account-settings-faqs/why-am-i-getting-an-error-message-that-my-email-address-doesnt-match-when-i-try-to-log-in/,https://help.heap.io/hc/en-us/articles/37272001204497,
+/getting-started/account-settings-faqs/how-do-i-cancel-my-subscription-or-close-my-heap-account/,https://help.heap.io/hc/en-us/articles/37272014222865,
+/getting-started/account-settings-faqs/why-is-my-heap-workspace-locked/,https://help.heap.io/hc/en-us/articles/37272014294673,
+/getting-started/account-settings-faqs/how-do-i-uninstall-heap/,https://help.heap.io/hc/en-us/articles/37272001325969,
+/getting-started/setting-up-heap/frame-your-business-questions/,https://help.heap.io/hc/en-us/articles/37271903407889,
+/getting-started/setting-up-heap/enrich-your-dataset-via-apis/,https://help.heap.io/hc/en-us/articles/37271977321105,
+/getting-started/setting-up-heap/integrate-with-your-warehouse-and-third-party-tools/,https://help.heap.io/hc/en-us/articles/37271999549969,
+/getting-started/setting-up-heap/plan-your-data-governance-strategy/,https://help.heap.io/hc/en-us/articles/37271903516049,
+/getting-started/setting-up-heap/create-and-manage-definitions/,https://help.heap.io/hc/en-us/articles/37271988141073,
+/getting-started/setting-up-heap/learn-our-data-governance-tools/,https://help.heap.io/hc/en-us/articles/37272013229585,
+/getting-started/setting-up-heap/complete-rollout/,https://help.heap.io/hc/en-us/articles/37272000257297,
+/getting-started/setting-up-heap/create-your-first-chart/,https://help.heap.io/hc/en-us/articles/37271985020817,
+/getting-started/how-heap-works/autocaptured-data/,https://help.heap.io/hc/en-us/articles/37271985221137,
+/getting-started/how-heap-works/heaps-data-model/,https://help.heap.io/hc/en-us/articles/37272013571601,
+/getting-started/how-heap-works/before-installing-key-considerations/,https://help.heap.io/hc/en-us/articles/37272000610705,
+/getting-started/how-heap-works/how-can-i-check-if-heap-is-installed-correctly-on-my-website/,https://help.heap.io/hc/en-us/articles/37271988967953,
+/getting-started/how-heap-works/tracking-web-custom-events-client-side-vs-server-side/,https://help.heap.io/hc/en-us/articles/37271959816465,
+/getting-started/how-heap-works/installation/,https://help.heap.io/hc/en-us/articles/37271989412241,
+/getting-started/how-heap-works/heaps-security-disclosure-policy/,https://help.heap.io/hc/en-us/articles/37271977366161,
+/integrations/testing-and-personalization/split/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/testing-and-personalization/statsig-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/reverse-etl/hightouch-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/reverse-etl/census-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/user-guides/userlist-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/user-guides/product-fruits-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/user-guides/userflow-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/user-guides/candu-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/user-guides/commandbar/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/integrations/marketing-automation/cordial-integration/,https://help.heap.io/hc/en-us/articles/37271890207889,
+/define-analyze/data-management/creating-and-managing-snapshots/,https://help.heap.io/hc/en-us/articles/37271984209297,
+/heap-administration/data-management/events/,https://help.heap.io/hc/en-us/articles/37271983537937,
+/define-analyze/analysis-features/a-b-testing/,https://help.heap.io/hc/en-us/articles/37271956241681-A-B-testing,
+/heap-plays/heap-play-using-a-b-testing-to-improve-usage/,https://help.heap.io/hc/en-us/articles/37271922721297-Use-A-B-Testing-to-Improve-Usage,
+/charts/popular-charts/usage-over-time-chart-overview/,https://help.heap.io/hc/en-us/articles/37271942397329-Usage-over-time-overview,
+/define-analyze/data-management/qa-events-with-live-view/,https://help.heap.io/hc/en-us/articles/37271987293073-Live-data-feed#qa-events-and-snapshots-with-live-data-feed,
+/define-analyze/data-management/qa-events-with-live-view/#qa-events-with-live-view,https://help.heap.io/hc/en-us/articles/37271987293073-Live-data-feed#qa-events-and-snapshots-with-live-data-feed,
+/heap-administration/data-management/creating-and-managing-snapshots/,https://help.heap.io/hc/en-us/articles/37271984209297-Snapshots-overview,
+/integrations/user-guides/delighted/,https://help.heap.io/hc/en-us/articles/37271681747345-Delighted-Integration,
+/definitions/segments/segments-overview/#bots-by-ip-address,https://help.heap.io/hc/en-us/articles/37271987605393-Segments-overview#bots-by-ip-address,
+/definitions/segments/segments-overview/,https://help.heap.io/hc/en-us/articles/37271987605393-Segments-overview,
+/analysis-examples/analysis-features/account-health-analysis/,https://help.heap.io/hc/en-us/articles/37271942935825-Account-Health-Analysis,
+/definitions/events/events-overview/,https://help.heap.io/hc/en-us/articles/37271983537937-Events-overview,
+/data-capture-and-management/analysis-features/funnel-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271972717073-Funnel-analysis-overview,
+/define-analyze/data-management/define-events-with-visual-labeling/,https://help.heap.io/hc/en-us/sections/36055200134673-Visual-labeling,
+/heap-administration/data-management/event-visualizer/,https://help.heap.io/hc/en-us/sections/36055200134673-Visual-labeling,
+/heap-administration/data-management/segments/,https://help.heap.io/hc/en-us/articles/37271987605393-Segments-overview,
+/analysis-examples/analysis-features/filters/,https://help.heap.io/hc/en-us/articles/37271973048337-Filters,
+/analysis-examples/analysis-features/suggested-reports/,https://help.heap.io/hc/en-us/articles/37271899999633-Chart-Templates,
+/heap-administration/data-management/projects-environments/,https://help.heap.io/hc/en-us/articles/37271831324945-Projects-Environments,
+/analysis-examples/analysis-features/group-by/,https://help.heap.io/hc/en-us/articles/37271956062097-Group-By,
+/analysis-examples/analysis-features/graph/,https://help.heap.io/hc/en-us/articles/37271942397329-Usage-over-time-overview,
+/definitions/events/how-to-define-events-for-web-mobile-react-and-angular-apps/,https://help.heap.io/hc/en-us/articles/37271955905169-How-to-label-events-for-web-mobile-react-and-angular-apps,
+/heap-administration/data-management/properties/,https://help.heap.io/hc/en-us/articles/37271957981201-Properties-overview,
+/heap-administration/team-management/invite-teammates-and-set-permissions/,https://help.heap.io/hc/en-us/articles/37271998011665-Teammates-Permissions,
+/heap-administration/data-management/shared-vs-personal-spaces/,https://help.heap.io/hc/en-us/articles/37271998836241-Shared-vs-Personal-Spaces,
+/analysis-examples/analysis-faqs/what-does-average-time-between-measure/,https://help.heap.io/hc/en-us/articles/37271978653073-What-does-Average-Time-Between-measure,
+/charts/chart-types/users-and-sessions-overview/,https://help.heap.io/hc/en-us/articles/37271942563217-Users-overview,
+/define-analyze/react-dom-minification/general-strategies-for-using-heap-with-a-minified-dom,https://help.heap.io/hc/en-us/articles/37271861236881-General-Strategies-for-Using-Heap-with-a-Minified-DOM,
+/define-analyze/data-management/event-visualizer/,https://help.heap.io/hc/en-us/sections/36055200134673-Visual-labeling,
+/define-analyze/react-dom-minification/react-styling-libraries-dom-minification/,https://help.heap.io/hc/en-us/articles/37271665284113-React-Styling-Libraries-DOM-Minification,
+/define-analyze/data-management-faqs/i-cant-get-visual-labeling-web-to-work-why/,https://help.heap.io/hc/en-us/articles/37271978469393-I-can-t-get-visual-labeling-web-to-work-Why,
+/define-analyze/data-management/creating-and-managing-events/,https://help.heap.io/hc/en-us/articles/37271927827345-Updating-and-organizing-events,
+/define-analyze/managing-sessions/session-behavior/,https://help.heap.io/hc/en-us/articles/37271974516753-Session-Behavior,
+/category/integrations/,https://help.heap.io/hc/en-us/categories/36055135326481-Integrations,
+/definitions/properties/using-regex-to-define-formula-properties/,https://help.heap.io/hc/en-us/articles/37271975416209-Using-regex-to-define-formula-properties,
+/heap-administration/data-management/live-view/,https://help.heap.io/hc/en-us/articles/37271987293073-Live-data-feed,
+/session-replay/session-replay-data-privacy/session-replay-privacy-settings/,https://help.heap.io/hc/en-us/articles/37271869018129-Session-Replay-Privacy-and-Security-Settings,
+/define-analyze/data-management/pageview-suggestions/,https://help.heap.io/hc/en-us/articles/37271976100625-Pageview-suggestions,
+/define-analyze/analysis-features/behavioral-properties/,https://help.heap.io/hc/en-us/articles/37271997013649-Behavioral-Properties,
+/define-analyze/analysis-features/filters/,https://help.heap.io/hc/en-us/articles/37271973048337-Filters,
+/category/getting-started/,https://help.heap.io/hc/en-us/categories/36055118613393-Getting-Started,
+/analysis-examples/analysis-features/active-usage-analysis/,https://help.heap.io/hc/en-us/articles/37271997224593-Active-Usage-Analysis,
+/category/data-privacy/,https://help.heap.io/hc/en-us/categories/36055091645329-Data-Privacy,
+/analysis-examples/analysis-features/funnel/,https://help.heap.io/hc/en-us/articles/37271972717073-Funnel-analysis-overview,
+/analysis-examples/conversion/adwords-manual-auto-tagging-best-practices,https://help.heap.io/hc/en-us/articles/37271940208785-Google-Ads-manual-auto-tagging-best-practices,
+/analysis-examples/analysis-features/a-b-testing/,https://help.heap.io/hc/en-us/articles/37271956241681-A-B-testing,
+/success-guides/marketing/adwords-manual-auto-tagging-best-practices/,https://help.heap.io/hc/en-us/articles/37271940208785-Google-Ads-manual-auto-tagging-best-practices,
+/heap-plays/heap-play-measure-baseline-acquisition/,https://help.heap.io/hc/en-us/articles/37271935541265-Measure-Baseline-Acquisition-Performance,
+/heap-plays/site-overview/,https://help.heap.io/hc/en-us/articles/37271937169297-Site-Overview,
+/heap-plays/heap-play-audience-overview/,https://help.heap.io/hc/en-us/articles/37271934378385-Audience-Overview-Web-only,
+/heap-plays/measure-your-baseline-retention-performance/,https://help.heap.io/hc/en-us/articles/37271909760017-Measure-Baseline-Retention-Performance,
+/heap-plays/measure-your-feature-adoption/,https://help.heap.io/hc/en-us/articles/37271951187985-Measure-Feature-Adoption,
+/heap-plays/measure-your-baseline-activation-performance/,https://help.heap.io/hc/en-us/articles/37271925451281-Measure-Baseline-Activation-Performance,
+/heap-plays/subscription-retention/,https://help.heap.io/hc/en-us/articles/37271952481169-Subscription-Retention,
+/heap-plays/blog-overview/,https://help.heap.io/hc/en-us/articles/37271952310801-Blog-Overview,
+/heap-plays/blog-performance/,https://help.heap.io/hc/en-us/articles/37271937273873-Blog-Performance,
+/heap-plays/audience-overview-web-app/,https://help.heap.io/hc/en-us/articles/37271924892177-Audience-Overview-Web-App,
+/heap-plays/nps-overview/,https://help.heap.io/hc/en-us/articles/37271963895313-NPS-Overview,
+/heap-plays/measure-feature-engagement-and-impact/,https://help.heap.io/hc/en-us/articles/37271909734801-Measure-Feature-Engagement-and-Impact,
+/heap-plays/measure-your-in-app-guides/,https://help.heap.io/hc/en-us/articles/37271840359441-Measure-In-App-Guides,
+/heap-plays/measure-your-baseline-email-performance/,https://help.heap.io/hc/en-us/articles/37271855957777-Measure-your-baseline-email-performance,
+/heap-plays/heap-play-checkout-performance-overview/,https://help.heap.io/hc/en-us/articles/37271925482129-Measure-Checkout-Performance,
+/heap-plays/promotion-engagement-impact/,https://help.heap.io/hc/en-us/articles/37271926263953-Promotion-Engagement-Impact,
+/heap-plays/heap-play-ecommerce-metrics-overview/,https://help.heap.io/hc/en-us/articles/37271964989841-eCommerce-Metrics-Overview,
+/heap-plays/quiz-engagement-impact/,https://help.heap.io/hc/en-us/articles/37271951102737-Quiz-Engagement-Impact,
+/heap-administration/account-settings-faqs/how-does-daylight-savings-time-affect-my-data/,https://help.heap.io/hc/en-us/articles/37271943371921-How-does-daylight-savings-time-affect-my-data,
+/category/heap-administration/secure-access/,https://help.heap.io/hc/en-us/sections/36055227332753-Secure-Access,
+/category/definitions/snapshots/,https://help.heap.io/hc/en-us/sections/36055200620177-Snapshots,
+/define-analyze/data-management/creating-and-managing-segments/,https://help.heap.io/hc/en-us/articles/37271987605393-Segments-overview,
+/analysis-examples/account-health/identify-high-risk-accounts/,https://help.heap.io/hc/en-us/articles/37271972536337-Identify-high-risk-accounts,
+/category/definitions/visual-labeling/,https://help.heap.io/hc/en-us/sections/36055200134673-Visual-labeling,
+/definitions/snapshots/capture-search-queries-via-snapshots/,https://help.heap.io/hc/en-us/articles/37271987800209-Capture-Search-Queries-via-Snapshots,
+/definitions/events/how-to-combine-events-using-a-combo-event/,https://help.heap.io/hc/en-us/articles/37271999013009-How-to-combine-events-using-a-combo-event,
+/define-analyze/data-management-faqs/how-do-i-figure-out-the-purpose-of-an-event-that-was-created-by-someone-else/,https://help.heap.io/hc/en-us/articles/37271656096657-How-do-I-figure-out-the-purpose-of-an-event-that-was-created-by-someone-else,
+/analysis-examples/analysis-features/retention/,https://help.heap.io/hc/en-us/articles/37271980341009-Retention-analysis-overview,
+/definitions/popular-definitions/define-events-with-visual-labeling-web/,https://help.heap.io/hc/en-us/sections/36055200134673,
+/analysis-examples/analysis-features/users/,https://help.heap.io/hc/en-us/articles/37271997224593-Active-Usage-Analysis,
+/define-analyze/data-management/categories-and-naming-conventions/,https://help.heap.io/hc/en-us/articles/37272012827537-Step-4-Establish-Categories-Naming-Conventions,
+/getting-started/setting-up-heap/establish-naming-conventions/,https://help.heap.io/hc/en-us/articles/37272012827537-Step-4-Establish-Categories-Naming-Conventions,
+/integrations/email-marketing/salesforce-marketing-cloud-exacttarget/,https://help.heap.io/hc/en-us/articles/37271857838609-Salesforce-Marketing-Cloud-SFMC-Data-In,
+/integrations/other/looker-actions-integration/,https://help.heap.io/hc/en-us/articles/37271953513873-Looker-Data-Import-Integration,
+/data-management/data-management-features/dashboards-overview/#dashboard-templates,https://help.heap.io/hc/en-us/articles/37271898707473-Dashboards-overview#dashboard-templates,
+/define-analyze/analysis-features/graph-analysis/#number-of-users,https://help.heap.io/hc/en-us/articles/37271942397329-Usage-over-time-overview,
+/definitions/properties/properties-overview/,https://help.heap.io/hc/en-us/articles/37271957981201-Properties-overview,
+/heap-administration/data-governance/definition-verification/,https://help.heap.io/hc/en-us/articles/37271986796433-Event-property-and-segment-verification,
+/data-capture-and-management/analysis-features/graph-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271942397329-Usage-over-time-overview,
+/uncategorized/heatmap-analysis-overview/#additional-filters-optional,https://help.heap.io/hc/en-us/articles/37271942500241-Heatmap-analysis-overview#additional-filters-optional,
+/definitions/properties/how-to-create-defined-properties/,https://help.heap.io/hc/en-us/articles/37271999234193-How-to-create-new-labeled-properties,
+/category/heap-connect/,https://help.heap.io/hc/en-us/categories/36055118751633-Heap-Connect,
+/define-analyze/analysis-features/graph-analysis/#multi-event-graphs-multigraphs,https://help.heap.io/hc/en-us/articles/37271941857169-Compare-multiple-events-to-see-which-ones-have-been-done-most,
+/integrations/testing-and-personalization/optimizely/,https://help.heap.io/hc/en-us/articles/37271697524753-Optimizely-X-Integration,
+/charts/popular-charts/funnel-analysis-overview/,https://help.heap.io/hc/en-us/articles/37271972717073-Funnel-analysis-overview,
+/data-privacy/data-privacy-faqs/how-do-i-use-heap-to-comply-with-data-privacy-legislation/,https://help.heap.io/hc/en-us/articles/37271887185041-Heap-Privacy-Features,
+/define-analyze/analysis-features/account-health-analysis/,https://help.heap.io/hc/en-us/articles/37271942935825-Account-Health-Analysis,
+define-analyze/analysis-features/retention-analysis/,https://help.heap.io/hc/en-us/articles/37271980341009-Retention-analysis-overview,
+/definitions/properties/stateful-vs-stateless-properties/#stateless-properties,https://help.heap.io/hc/en-us/articles/37271904637073-Stateful-vs-stateless-properties#stateless-properties,
+/analysis-examples/unexpected-results/why-do-i-see-referrers-from-my-own-domain-in-heap/,https://help.heap.io/hc/en-us/articles/37271980023569-Why-do-I-see-referrers-from-my-own-domain-in-Heap,
+/category/data-types/visual-labeling/,https://help.heap.io/hc/en-us/sections/36055200134673-Visual-labeling,
+/define-analyze/data-management-faqs/i-cant-get-the-event-visualizer-web-to-work-why/,https://help.heap.io/hc/en-us/articles/37271978469393-I-can-t-get-visual-labeling-web-to-work-Why,
+/getting-started/installation-guides/web/,https://help.heap.io/hc/en-us/articles/37271989412241-Installation-Guides,
+/charts/chart-types/engagement-matrix-overview/,https://help.heap.io/hc/en-us/articles/37271892234001-Engagement-analysis-overview,
